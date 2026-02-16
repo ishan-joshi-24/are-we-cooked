@@ -1,0 +1,257 @@
+{
+  "articles": [
+    {
+      "title": "Kana emerges from stealth with $15M to build flexible AI agents for marketers",
+      "link": "https://techcrunch.com/2026/02/18/kana-emerges-from-stealth-with-15m-to-build-flexible-ai-agents-for-marketers/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 15:08:40 +0000",
+      "snippet": "Kana, a new AI marketing startup from the founders of Rapt and Krux, has raised $15 million to build customizable, agent-based marketing tools."
+    },
+    {
+      "title": "Microsoft says Office bug exposed customers’ confidential emails to Copilot AI",
+      "link": "https://techcrunch.com/2026/02/18/microsoft-says-office-bug-exposed-customers-confidential-emails-to-copilot-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 14:44:28 +0000",
+      "snippet": "Microsoft said the bug meant that its Copilot AI chatbot was reading and summarizing paying customers' confidential emails, bypassing data protection policies."
+    },
+    {
+      "title": "OpenAI pushes into higher education as India seeks to scale AI skills",
+      "link": "https://techcrunch.com/2026/02/18/openai-pushes-into-higher-education-as-india-seeks-to-scale-ai-skills/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 14:32:42 +0000",
+      "snippet": "OpenAI says its India education partnerships aim to reach more than 100,000 students, faculty and staff over the next year."
+    },
+    {
+      "title": "World Labs lands $200M from Autodesk to bring world models into 3D workflows",
+      "link": "https://techcrunch.com/2026/02/18/world-labs-lands-200m-from-autodesk-to-bring-world-models-into-3d-workflows/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 14:00:00 +0000",
+      "snippet": "The partnership will see the two companies exploring how World Labs’ models can work alongside Autodesk’s tools, and vice versa, starting with a focus on entertainment use cases."
+    },
+    {
+      "title": "India’s Sarvam wants to bring its AI models to feature phones, cars and smart glasses",
+      "link": "https://techcrunch.com/2026/02/18/indias-sarvam-wants-to-bring-its-ai-models-to-feature-phones-cars-and-smart-glasses/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 13:01:04 +0000",
+      "snippet": "The company is using edge models that take up only megabytes of space, can run on most phones with existing processors, and can work offline."
+    },
+    {
+      "title": "Indian AI lab Sarvam’s new models are a major bet on the viability of open-source AI",
+      "link": "https://techcrunch.com/2026/02/18/indian-ai-lab-sarvams-new-models-are-a-major-bet-on-the-viability-of-open-source-ai/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Wed, 18 Feb 2026 12:55:20 +0000",
+      "snippet": "The new lineup includes 30-billion and 105-billion parameter models; a text-to-speech model; a speech-to-text model; and a vision model to parse documents."
+    },
+    {
+      "title": "Perplexity joins anti-ad camp as AI companies battle over trust and revenue ",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/880562/perplexity-ditches-ai-ads",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-18T11:02:22.000Z",
+      "snippet": "AI search startup Perplexity is distancing itself from ads amid fears users won't trust chatbots with an agenda to upsell. The move highlights an emerging crossroads for the AI industry as the sector'"
+    },
+    {
+      "title": "Meta&#8217;s new deal with Nvidia buys up millions of AI chips",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/880513/nvidia-meta-ai-grace-vera-chips",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-18T00:27:08.000Z",
+      "snippet": "Meta has struck a multiyear deal to expand its data centers with millions of Nvidia's Grace and Vera CPUs and Blackwell and Rubin GPUs. While Meta has long been using Nvidia's hardware for its AI prod"
+    },
+    {
+      "title": "Google’s AI search results will make links more obvious",
+      "link": "https://www.theverge.com/tech/880475/google-ai-overviews-ai-mode-links-update",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T22:38:24.000Z",
+      "snippet": "Google says it will now display links more prominently inside its AI-powered features in Search. Robby Stein, the vice president of Google Search, announced on Tuesday that a list of links will now ap"
+    },
+    {
+      "title": "Google announces dates for I/O 2026",
+      "link": "https://www.theverge.com/tech/880401/google-io-2026-dates-ai",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T20:56:56.000Z",
+      "snippet": "It's official: Google I/O 2026 will take place from May 19th to 20th. In an announcement on Tuesday, Google says it will share the \"latest AI breakthroughs and updates in products across the company, "
+    },
+    {
+      "title": "Apple is reportedly cooking up a trio of AI wearables",
+      "link": "https://techcrunch.com/2026/02/17/apple-is-reportedly-cooking-up-a-trio-of-ai-wearables/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 20:14:00 +0000",
+      "snippet": "As the AI hardware space heats up, the iPhone maker has multiple smart products in development."
+    },
+    {
+      "title": "Apple is reportedly planning to launch AI-powered glasses, a pendant, and AirPods",
+      "link": "https://www.theverge.com/tech/880293/apple-ai-hardware-smart-glasses-pin-airpods",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T19:26:21.000Z",
+      "snippet": "The second-gen Ray-Ban Meta smart glasses. | Photo by Amelia Holowaty Krales / The Verge\t\n\nApple is pushing ahead with plans to launch its first pair of smart glasses, along with an AI-powered pendant"
+    },
+    {
+      "title": "WordPress’ new AI assistant will let users edit their sites with prompts",
+      "link": "https://www.theverge.com/tech/880223/wordpress-launches-ai-assistant",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T18:33:15.000Z",
+      "snippet": "Starting on Tuesday, WordPress users can edit their websites using the new AI assistant built into the platform's site editor and media library, TechCrunch reports. The AI has a sidebar in the WordPre"
+    },
+    {
+      "title": "Anthropic releases Sonnet 4.6",
+      "link": "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 18:00:00 +0000",
+      "snippet": "Anthropic has released a new version of its midsized Sonnet model, keeping pace with the company's four-month update cycle."
+    },
+    {
+      "title": "Mistral AI buys Koyeb in first acquisition to back its cloud ambitions",
+      "link": "https://techcrunch.com/2026/02/17/mistral-ai-buys-koyeb-in-first-acquisition-to-back-its-cloud-ambitions/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 17:22:09 +0000",
+      "snippet": "Mistral AI has agreed to buy Koyeb, a Paris-based startup that simplifies AI app deployment at scale and manages the infrastructure behind it."
+    },
+    {
+      "title": "SpaceX vets raise $50M Series A for data center links",
+      "link": "https://techcrunch.com/2026/02/17/spacex-vets-raise-50m-series-a-for-data-center-links/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 17:00:00 +0000",
+      "snippet": "Mesh aims to mass-produce optical transceivers for AI data centers."
+    },
+    {
+      "title": "Running AI models is turning into a memory game",
+      "link": "https://techcrunch.com/2026/02/17/running-ai-models-is-turning-into-a-memory-game/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 16:44:14 +0000",
+      "snippet": "When we talk about the cost of AI infrastructure, the focus is usually on Nvidia and GPUs -- but memory is an increasingly important part of the picture."
+    },
+    {
+      "title": "European Parliament blocks AI on lawmakers’ devices, citing security risks",
+      "link": "https://techcrunch.com/2026/02/17/european-parliament-blocks-ai-on-lawmakers-devices-citing-security-risks/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 16:30:43 +0000",
+      "snippet": "EU lawmakers found their government-issued devices were blocked from using the baked-in AI tools, amid fears that sensitive information could turn up on the U.S. servers of AI companies."
+    },
+    {
+      "title": "WordPress.com adds an AI Assistant that can edit, adjust styles, create images, and more",
+      "link": "https://techcrunch.com/2026/02/17/wordpress-com-adds-an-ai-assistant-that-can-edit-adjust-styles-create-images-and-more/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 16:10:44 +0000",
+      "snippet": "The feature is designed to work inside the website to understand its content and layout, allowing site owners to make changes with natural language commands. The WordPress AI assistant doesn't need pr"
+    },
+    {
+      "title": "Here are the 17 US-based AI companies that have raised $100M or more in 2026",
+      "link": "https://techcrunch.com/2026/02/17/here-are-the-17-us-based-ai-companies-that-have-raised-100m-or-more-in-2026/",
+      "source": "TechCrunch AI",
+      "publishedAt": "Tue, 17 Feb 2026 14:58:09 +0000",
+      "snippet": "Three U.S.-based AI companies raised rounds larger than $1 billion so far in 2026, with 14 others raising rounds of $100 million or more."
+    },
+    {
+      "title": "Laurie Spiegel on the difference between algorithmic music and ‘AI’",
+      "link": "https://www.theverge.com/report/879819/laurie-spiegel-is-celebrating-40-of-music-mouse-with-a-modern-revival",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T13:00:00.000Z",
+      "snippet": "From Bell Labs to Macs, Laurie Spiegel has pushed musical boundaries. | Image: Irina Prosser / Eventide\t\n\nIn 1986, electronic music pioneer Laurie Spiegel created Music Mouse, a way for those with a M"
+    },
+    {
+      "title": "Samsung is slopping AI ads all over its social channels",
+      "link": "https://www.theverge.com/tech/879864/samsung-ai-generated-edited-video-ads-slop",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-17T10:55:32.000Z",
+      "snippet": "Even if the AI wasn’t being disclosed, its usage in these videos isn’t exactly subtle. | Image: Samsung / The Verge\t\n\nAfter cramming AI into every inch of its smartphones, appliances, and other device"
+    },
+    {
+      "title": "Let&#8217;s talk about Ring, lost dogs, and the surveillance state",
+      "link": "https://www.theverge.com/podcast/879203/ring-search-party-super-bowl-ai-surveillance-privacy-security",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-16T15:00:00.000Z",
+      "snippet": "Today, let’s talk about the camera company Ring, lost dogs, and the surveillance state. \nYou probably saw this ad during the Super Bowl a couple of weekends ago:\n\nSince it aired for a massive audience"
+    },
+    {
+      "title": "After spooking Hollywood, ByteDance will tweak safeguards on new AI model",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/879644/bytedance-seedance-safeguards-ai-video-copyright-infringement",
+      "source": "The Verge AI",
+      "publishedAt": "2026-02-16T11:29:24.000Z",
+      "snippet": "Hollywood groups have spoken out against Seedance 2.0 since generated videos like fight scenes between Tom Cruise and Brad Pitt went viral. | Image by Dave Benett / WireImage via Getty\t\n\nTikTok creato"
+    },
+    {
+      "title": "Why Darren Aronofsky thought an AI-generated historical docudrama was a good idea",
+      "link": "https://arstechnica.com/features/2026/02/why-darren-aronofsky-thought-an-ai-generated-historical-docudrama-was-a-good-idea/",
+      "source": "Ars Technica AI",
+      "publishedAt": "Fri, 06 Feb 2026 11:30:17 +0000",
+      "snippet": "Production source says it takes \"weeks\" to produce just minutes of usable video."
+    },
+    {
+      "title": "So yeah, I vibe-coded a log colorizer—and I feel good about it",
+      "link": "https://arstechnica.com/features/2026/02/so-yeah-i-vibe-coded-a-log-colorizer-and-i-feel-good-about-it/",
+      "source": "Ars Technica AI",
+      "publishedAt": "Wed, 04 Feb 2026 12:00:37 +0000",
+      "snippet": "Some semi-unhinged musings on where LLMs fit into my life—and how I'll keep using them."
+    },
+    {
+      "title": "Does Anthropic believe its AI is conscious, or is that just what it wants Claude to think?",
+      "link": "https://arstechnica.com/information-technology/2026/01/does-anthropic-believe-its-ai-is-conscious-or-is-that-just-what-it-wants-claude-to-think/",
+      "source": "Ars Technica AI",
+      "publishedAt": "Thu, 29 Jan 2026 15:19:56 +0000",
+      "snippet": "We have no proof that AI models suffer, but Anthropic acts like they might for training purposes."
+    },
+    {
+      "title": "2026 Lucid Air Touring review: This feels like a complete car now",
+      "link": "https://arstechnica.com/features/2026/01/2026-lucid-air-touring-review-this-feels-like-a-complete-car-now/",
+      "source": "Ars Technica AI",
+      "publishedAt": "Fri, 23 Jan 2026 12:00:31 +0000",
+      "snippet": "It's efficient, easy to live with, and smooth to drive."
+    },
+    {
+      "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
+      "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
+      "source": "VentureBeat AI",
+      "publishedAt": "Thu, 22 Jan 2026 14:00:00 GMT",
+      "snippet": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi"
+    },
+    {
+      "title": "Has Gemini surpassed ChatGPT? We put the AI models to the test.",
+      "link": "https://arstechnica.com/features/2026/01/has-gemini-surpassed-chatgpt-we-put-the-ai-models-to-the-test/",
+      "source": "Ars Technica AI",
+      "publishedAt": "Wed, 21 Jan 2026 15:03:39 +0000",
+      "snippet": "Did Apple make the right choice in partnering with Google for Siri's AI features?"
+    },
+    {
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+      "source": "VentureBeat AI",
+      "publishedAt": "Mon, 19 Jan 2026 14:00:00 GMT",
+      "snippet": "The artificial intelligence coding revolution comes with a catch: it's expensive.\nClaude Code, Anthropic's terminal-based AI agent that can write, debug, and deploy code autonomously, has captured the"
+    },
+    {
+      "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+      "link": "https://venturebeat.com/technology/listen-labs-raises-usd69m-after-viral-billboard-hiring-stunt-to-scale-ai",
+      "source": "VentureBeat AI",
+      "publishedAt": "Fri, 16 Jan 2026 14:01:00 GMT",
+      "snippet": "Alfred Wahlforss was running out of options. His startup, Listen Labs, needed to hire over 100 engineers, but competing against Mark Zuckerberg's $100 million offers seemed impossible. So he spent $5,"
+    },
+    {
+      "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+      "link": "https://venturebeat.com/technology/salesforce-rolls-out-new-slackbot-ai-agent-as-it-battles-microsoft-and",
+      "source": "VentureBeat AI",
+      "publishedAt": "Tue, 13 Jan 2026 13:00:00 GMT",
+      "snippet": "Salesforce on Tuesday launched an entirely rebuilt version of Slackbot, the company's workplace assistant, transforming it from a simple notification tool into what executives describe as a fully powe"
+    },
+    {
+      "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+      "link": "https://venturebeat.com/technology/anthropic-launches-cowork-a-claude-desktop-agent-that-works-in-your-files-no",
+      "source": "VentureBeat AI",
+      "publishedAt": "Mon, 12 Jan 2026 11:30:00 GMT",
+      "snippet": "Anthropic released Cowork on Monday, a new AI agent capability that extends the power of its wildly successful Claude Code tool to non-technical users — and according to company insiders, the team bui"
+    },
+    {
+      "title": "Nous Research's NousCoder-14B is an open-source coding model landing right in the Claude Code moment",
+      "link": "https://venturebeat.com/technology/nous-researchs-nouscoder-14b-is-an-open-source-coding-model-landing-right-in",
+      "source": "VentureBeat AI",
+      "publishedAt": "Wed, 07 Jan 2026 20:00:00 GMT",
+      "snippet": "Nous Research, the open-source artificial intelligence startup backed by crypto venture firm Paradigm, released a new competitive programming model on Monday that it says matches or exceeds several la"
+    },
+    {
+      "title": "The creator of Claude Code just revealed his workflow, and developers are losing their minds",
+      "link": "https://venturebeat.com/technology/the-creator-of-claude-code-just-revealed-his-workflow-and-developers-are",
+      "source": "VentureBeat AI",
+      "publishedAt": "Mon, 05 Jan 2026 07:45:00 GMT",
+      "snippet": "When the creator of the world's most advanced coding agent speaks, Silicon Valley doesn't just listen — it takes notes.\nFor the past week, the engineering community has been dissecting a thread on X f"
+    }
+  ],
+  "fetchedAt": "2026-02-18T15:44:43.026Z"
+}

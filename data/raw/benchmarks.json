@@ -1,0 +1,47 @@
+{
+  "benchmarks": [
+    {
+      "name": "MMLU Pro",
+      "topScore": 85.2,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 83.8,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    },
+    {
+      "name": "SWE-bench Verified",
+      "topScore": 62.4,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 54.6,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    },
+    {
+      "name": "HumanEval",
+      "topScore": 92.1,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 90.2,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    },
+    {
+      "name": "MATH",
+      "topScore": 78.5,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 76.1,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    },
+    {
+      "name": "ARC-Challenge",
+      "topScore": 96.8,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 96.4,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    },
+    {
+      "name": "GPQA Diamond",
+      "topScore": 65.3,
+      "topModel": "zai-org/GLM-5",
+      "previousTopScore": 61.2,
+      "lastUpdated": "2026-02-18T15:44:41.302Z"
+    }
+  ],
+  "fetchedAt": "2026-02-18T15:44:41.302Z"
+}

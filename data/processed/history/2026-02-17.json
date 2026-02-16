@@ -1,0 +1,164 @@
+{
+  "date": "2026-02-17",
+  "generatedAt": "2026-02-17T15:28:15.419Z",
+  "overall": {
+    "score": 65,
+    "previousScore": 64,
+    "change": 1,
+    "threatLevel": "CRISPY",
+    "headline": "Model zoo explodes with specialized architectures while research pushes into quantum, molecular, and physical domains"
+  },
+  "subIndices": [
+    {
+      "name": "Capability Cooked",
+      "slug": "capability",
+      "score": 75,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "HuggingFace trending shows a proliferation of advanced architectures including GLM-5 (1279 likes), MiniMax-M2.5 (688 likes), and multiple quantum/molecular modeling systems. ArXiv papers reveal expansion beyond traditional ML into physics-informed networks, quantum systems, and formal verification of neural solvers. The diversity of specialized models (TTS, OCR, code generation, medical imaging) indicates capability breadth expanding rapidly.",
+      "keySignals": [
+        "Multiple frontier models released: GLM-5, MiniMax-M2.5, Nanbeige4.1, all with strong engagement metrics",
+        "Physics-aware neural networks with formal verification properties emerging (BEACONS)",
+        "Quantum computing integration: Distributed Quantum Gaussian Processes for multi-agent systems",
+        "50+ new models trending on HuggingFace spanning text, vision, speech, and scientific domains"
+      ],
+      "previousScore": 74
+    },
+    {
+      "name": "Jobs Cooked",
+      "slug": "jobs",
+      "score": 57,
+      "change": 1,
+      "threatLevel": "TOASTY",
+      "reasoning": "Contact center AI systems now feature automated agent quality assurance and counterfactual fairness evaluation, directly targeting workforce assessment roles. Drug discovery agents (Hunt Globally) automate complex research and scouting traditionally done by specialized analysts. Web agents embedding into custom UIs (EmbeWebAgent) enable automation of enterprise workflows previously requiring human judgment.",
+      "keySignals": [
+        "LLM-based contact center QA systems automating workforce evaluation and coaching feedback",
+        "Bio-pharmaceutical AI agents autonomously scouting drug assets across global, multilingual sources",
+        "Embedded web agents with function registries enabling direct enterprise automation",
+        "Specialized models for medical imaging, legal analysis, and code generation reaching production quality"
+      ],
+      "previousScore": 56
+    },
+    {
+      "name": "Investment Cooked",
+      "slug": "investment",
+      "score": 71,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "HuggingFace now hosts 500,000+ models, indicating massive ecosystem investment. Multiple companies releasing frontier models simultaneously (Zhipu AI, MiniMax, Nanbeige, Qwen, inclusionAI) suggests sustained competitive funding. Enterprise-focused solutions proliferating across healthcare, finance, and contact centers. FP8 quantization and efficient inference becoming standard, lowering deployment barriers.",
+      "keySignals": [
+        "HuggingFace total models reached 500,000 milestone, up from previous tracking",
+        "Multiple Chinese AI companies releasing competitive frontier models within days",
+        "Enterprise deployment tools mature: NVFP4 quantization, fp8 models, GGUF variants for all major releases",
+        "Specialized vertical solutions for healthcare, pharma, finance indicating deep enterprise adoption"
+      ],
+      "previousScore": 70
+    },
+    {
+      "name": "Content Cooked",
+      "slug": "content",
+      "score": 62,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "ArXiv shows 50+ AI-related papers in a single day across diverse domains, from quantum physics to drug discovery. Text-to-speech models (kani-tts-2, MioTTS) achieving multilingual capabilities. OCR and document understanding models (LightOnOCR-2) handling complex multimodal content. Content generation expanding into 3D environments (PhyScensis) and video with spatial consistency (AnchorWeave).",
+      "keySignals": [
+        "50+ AI research papers published covering physics, biology, language, and robotics",
+        "Advanced TTS models supporting multiple languages with emotional control",
+        "World-consistent video generation with spatial memory systems",
+        "Multimodal content summarization at web-scale using CLIP-based alignment"
+      ],
+      "previousScore": 61
+    }
+  ],
+  "dailySummary": {
+    "date": "2026-02-17",
+    "narrative": "## Field Report — 2026-02-17\n\nThe model zoo has **officially become a menagerie**. HuggingFace is now hosting a staggering **500,000 models**, and today's trending page reads like a greatest hits compilation from multiple AI labs releasing frontier systems simultaneously. GLM-5 is pulling 1,279 likes and 168K downloads in less than a week, while MiniMax-M2.5 and Nanbeige4.1 are fighting for attention with their own compelling benchmarks. This isn't a single company flexing—it's an entire ecosystem **cooking in parallel**.\n\nWhat's particularly spicy today is the **domain expansion beyond traditional NLP**. We're seeing physics-informed neural networks with formal verification properties (BEACONS), quantum Gaussian processes for multi-agent systems, and molecular diffusion models that respect group symmetries. The ArXiv feed dropped 50+ papers ranging from \"Symmetry in language statistics\" to \"Hunt Globally: Deep Research AI Agents for Drug Asset Scouting.\" That last one is worth flagging—it's an AI system autonomously scanning Chinese patent databases and regional journals to surface pharmaceutical assets that human analysts would miss. **That's not augmentation, that's replacement**.\n\nOn the enterprise front, the automation noose is **tightening around knowledge work**. Contact center AI now features LLM-based agent quality assurance with counterfactual fairness evaluation—essentially robots grading human performance and suggesting \"coaching feedback.\" EmbeWebAgent is embedding AI directly into custom enterprise UIs with function registries, turning every internal tool into a potential automation target. These aren't prototypes; companies are building production infrastructure.\n\nThe investment picture remains **aggressively bullish**. Multiple Chinese labs (Zhipu AI, MiniMax, inclusionAI) are shipping competitive models within days of each other, suggesting sustained funding despite global economic headwinds. The proliferation of quantization formats (FP8, GGUF, NVFP4) and deployment tools means these models are getting cheaper and easier to run. When Nvidia is releasing optimized quantized versions of models like Kimi-K2.5, you know the infrastructure for widespread deployment is **locked and loaded**.\n\nThe content generation space is evolving from \"impressive demos\" to \"actual infrastructure.\" We've got multilingual TTS systems with emotional control, OCR models handling complex documents in 12 languages, and video generation maintaining spatial consistency through retrieved local memories. The gap between \"AI-generated\" and \"human-created\" continues to narrow across modalities. Text style transfer papers are now discussing roundtrip translation and parameter-efficient fine-tuning like it's standard practice—because **it is**.",
+    "topSignals": [
+      "HuggingFace ecosystem hits 500,000 total models with multiple frontier releases in 48 hours",
+      "AI drug discovery agents autonomously scanning multilingual global sources, replacing analyst workflows",
+      "Contact center QA systems using LLMs to evaluate and coach human agents with fairness guarantees",
+      "Physics-informed neural networks achieving formal verification for PDE solvers",
+      "Enterprise web agents embedding directly into custom UIs with function-level automation capabilities"
+    ],
+    "outlook": "Watch for consolidation signals as the model zoo becomes unsustainable—either through standardization efforts or market concentration around a few dominant architectures. The quantum computing integration in ML pipelines is early but accelerating; if distributed quantum systems show practical advantages, we'll see rapid capital reallocation. Most critically, monitor enterprise deployment velocity: the gap between research and production is collapsing faster than regulatory frameworks can adapt."
+  },
+  "dataSources": [
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "lastUpdated": "2026-02-17T15:27:25.511Z",
+      "status": "fresh",
+      "itemCount": 30
+    },
+    {
+      "name": "HuggingFace",
+      "slug": "huggingface",
+      "lastUpdated": "2026-02-17T15:27:25.967Z",
+      "status": "fresh",
+      "itemCount": 50
+    },
+    {
+      "name": "ArXiv",
+      "slug": "arxiv",
+      "lastUpdated": "2026-02-17T15:27:25.377Z",
+      "status": "fresh",
+      "itemCount": 100
+    },
+    {
+      "name": "News RSS",
+      "slug": "news-rss",
+      "lastUpdated": "2026-02-17T15:27:25.593Z",
+      "status": "fresh",
+      "itemCount": 35
+    },
+    {
+      "name": "Benchmarks",
+      "slug": "benchmarks",
+      "lastUpdated": "2026-02-17T15:27:25.715Z",
+      "status": "fresh",
+      "itemCount": 6
+    },
+    {
+      "name": "Metaculus",
+      "slug": "metaculus",
+      "lastUpdated": "2026-02-17T15:27:25.983Z",
+      "status": "fresh",
+      "itemCount": 3
+    },
+    {
+      "name": "HN AI Density",
+      "slug": "hn-ai-density",
+      "lastUpdated": "2026-02-17T15:27:26.852Z",
+      "status": "fresh",
+      "itemCount": 2
+    },
+    {
+      "name": "Karpathy Tweets",
+      "slug": "karpathy-tweets",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 5
+    },
+    {
+      "name": "CEO Tweets",
+      "slug": "ceo-tweets",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 5
+    },
+    {
+      "name": "Inference Cost",
+      "slug": "inference-cost",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 9
+    },
+    {
+      "name": "Normie Index",
+      "slug": "normie-index",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 1
+    }
+  ]
+}

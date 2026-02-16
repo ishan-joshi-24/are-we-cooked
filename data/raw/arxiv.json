@@ -1,0 +1,1506 @@
+{
+  "recentPapers": [
+    {
+      "title": "Symmetry in language statistics shapes the geometry of model representations",
+      "authors": [
+        "Dhruva Karkada",
+        "Daniel J. Korchinski",
+        "Andres Nava",
+        "Matthieu Wyart",
+        "Yasaman Bahri"
+      ],
+      "summary": "Although learned representations underlie neural networks' success, their fundamental properties remain poorly understood. A striking example is the emergence of simple geometric structures in LLM representations: for example, calendar months organize into a circle, years form a smooth one-dimensional manifold, and cities' latitudes and longitudes can be decoded by a linear probe. We show that the statistics of language exhibit a translation symmetry -- e.g., the co-occurrence probability of two",
+      "published": "2026-02-16T18:59:55Z",
+      "categories": [
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Long Context, Less Focus: A Scaling Gap in LLMs Revealed through Privacy and Personalization",
+      "authors": [
+        "Shangding Gu"
+      ],
+      "summary": "Large language models (LLMs) are increasingly deployed in privacy-critical and personalization-oriented scenarios, yet the role of context length in shaping privacy leakage and personalization effectiveness remains largely unexplored. We introduce a large-scale benchmark, PAPerBench, to systematically study how increasing context length influences both personalization quality and privacy protection in LLMs. The benchmark comprises approximately 29,000 instances with context lengths ranging from ",
+      "published": "2026-02-16T18:59:42Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Rethinking Diffusion Models with Symmetries through Canonicalization with Applications to Molecular Graph Generation",
+      "authors": [
+        "Cai Zhou",
+        "Zijie Chen",
+        "Zian Li",
+        "Jike Wang",
+        "Kaiyi Jiang"
+      ],
+      "summary": "Many generative tasks in chemistry and science involve distributions invariant to group symmetries (e.g., permutation and rotation). A common strategy enforces invariance and equivariance through architectural constraints such as equivariant denoisers and invariant priors. In this paper, we challenge this tradition through the alternative canonicalization perspective: first map each sample to an orbit representative with a canonical pose or order, train an unconstrained (non-equivariant) diffusi",
+      "published": "2026-02-16T18:58:55Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.GR",
+        "q-bio.BM"
+      ]
+    },
+    {
+      "title": "Generalization from Low- to Moderate-Resolution Spectra with Neural Networks for Stellar Parameter Estimation: A Case Study with DESI",
+      "authors": [
+        "Xiaosheng Zhao",
+        "Yuan-Sen Ting",
+        "Rosemary F. G. Wyse",
+        "Alexander S. Szalay",
+        "Yang Huang"
+      ],
+      "summary": "Cross-survey generalization is a critical challenge in stellar spectral analysis, particularly in cases such as transferring from low- to moderate-resolution surveys. We investigate this problem using pre-trained models, focusing on simple neural networks such as multilayer perceptrons (MLPs), with a case study transferring from LAMOST low-resolution spectra (LRS) to DESI medium-resolution spectra (MRS). Specifically, we pre-train MLPs on either LRS or their embeddings and fine-tune them for app",
+      "published": "2026-02-16T18:58:47Z",
+      "categories": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Hunt Globally: Deep Research AI Agents for Drug Asset Scouting in Investing, Business Development, and Search & Evaluation",
+      "authors": [
+        "Alisa Vinogradova",
+        "Vlad Vinogradov",
+        "Luba Greenwood",
+        "Ilya Yasny",
+        "Dmitry Kobyzev"
+      ],
+      "summary": "Bio-pharmaceutical innovation has shifted: many new drug assets now originate outside the United States and are disclosed primarily via regional, non-English channels. Recent data suggests >85% of patent filings originate outside the U.S., with China accounting for nearly half of the global total; a growing share of scholarly output is also non-U.S. Industry estimates put China at ~30% of global drug development, spanning 1,200+ novel candidates. In this high-stakes environment, failing to surfa",
+      "published": "2026-02-16T18:57:49Z",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "Scaling Beyond Masked Diffusion Language Models",
+      "authors": [
+        "Subham Sekhar Sahoo",
+        "Jean-Marie Lemercier",
+        "Zhihan Yang",
+        "Justin Deschenaux",
+        "Jingyu Liu"
+      ],
+      "summary": "Diffusion language models are a promising alternative to autoregressive models due to their potential for faster generation. Among discrete diffusion approaches, Masked diffusion currently dominates, largely driven by strong perplexity on language modeling benchmarks. In this work, we present the first scaling law study of uniform-state and interpolating discrete diffusion methods. We also show that Masked diffusion models can be made approximately 12% more FLOPs-efficient when trained with a si",
+      "published": "2026-02-16T18:54:47Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Text Style Transfer with Parameter-efficient LLM Finetuning and Round-trip Translation",
+      "authors": [
+        "Ruoxi Liu",
+        "Philipp Koehn"
+      ],
+      "summary": "This paper proposes a novel method for Text Style Transfer (TST) based on parameter-efficient fine-tuning of Large Language Models (LLMs). Addressing the scarcity of parallel corpora that map between styles, the study employs roundtrip translation to synthesize such parallel datasets from monolingual corpora. This approach creates 'neutralized' text devoid of stylistic attributes, essentially creating a shared input style at training-time and inference-time. Experimental results demonstrate cons",
+      "published": "2026-02-16T18:52:43Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Cold-Start Personalization via Training-Free Priors from Structured World Models",
+      "authors": [
+        "Avinandan Bose",
+        "Shuyue Stella Li",
+        "Faeze Brahman",
+        "Pang Wei Koh",
+        "Simon Shaolei Du"
+      ],
+      "summary": "Cold-start personalization requires inferring user preferences through interaction when no user-specific historical data is available. The core challenge is a routing problem: each task admits dozens of preference dimensions, yet individual users care about only a few, and which ones matter depends on who is asking. With a limited question budget, asking without structure will miss the dimensions that matter. Reinforcement learning is the natural formulation, but in multi-turn settings its termi",
+      "published": "2026-02-16T18:52:13Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames",
+      "authors": [
+        "Max Sobol Mark",
+        "Jacky Liang",
+        "Maria Attarian",
+        "Chuyuan Fu",
+        "Debidatta Dwibedi"
+      ],
+      "summary": "Many robot tasks require attending to the history of past observations. For example, finding an item in a room requires remembering which places have already been searched. However, the best-performing robot policies typically condition only on the current observation, limiting their applicability to such tasks. Naively conditioning on past observations often fails due to spurious correlations: policies latch onto incidental features of training histories that do not generalize to out-of-distrib",
+      "published": "2026-02-16T18:49:56Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Efficient Sampling with Discrete Diffusion Models: Sharp and Adaptive Guarantees",
+      "authors": [
+        "Daniil Dmitriev",
+        "Zhihan Huang",
+        "Yuting Wei"
+      ],
+      "summary": "Diffusion models over discrete spaces have recently shown striking empirical success, yet their theoretical foundations remain incomplete. In this paper, we study the sampling efficiency of score-based discrete diffusion models under a continuous-time Markov chain (CTMC) formulation, with a focus on $τ$-leaping-based samplers. We establish sharp convergence guarantees for attaining $\\varepsilon$ accuracy in Kullback-Leibler (KL) divergence for both uniform and masking noising processes. For unif",
+      "published": "2026-02-16T18:48:17Z",
+      "categories": [
+        "cs.LG",
+        "cs.IT",
+        "math.ST",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Distributed Quantum Gaussian Processes for Multi-Agent Systems",
+      "authors": [
+        "Meet Gandhi",
+        "George P. Kontoudis"
+      ],
+      "summary": "Gaussian Processes (GPs) are a powerful tool for probabilistic modeling, but their performance is often constrained in complex, largescale real-world domains due to the limited expressivity of classical kernels. Quantum computing offers the potential to overcome this limitation by embedding data into exponentially large Hilbert spaces, capturing complex correlations that remain inaccessible to classical computing approaches. In this paper, we propose a Distributed Quantum Gaussian Process (DQGP)",
+      "published": "2026-02-16T18:46:23Z",
+      "categories": [
+        "cs.MA",
+        "cs.LG",
+        "math.DG"
+      ]
+    },
+    {
+      "title": "Learning User Interests via Reasoning and Distillation for Cross-Domain News Recommendation",
+      "authors": [
+        "Mengdan Zhu",
+        "Yufan Zhao",
+        "Tao Di",
+        "Yulan Yan",
+        "Liang Zhao"
+      ],
+      "summary": "News recommendation plays a critical role in online news platforms by helping users discover relevant content. Cross-domain news recommendation further requires inferring user's underlying information needs from heterogeneous signals that often extend beyond direct news consumption. A key challenge lies in moving beyond surface-level behaviors to capture deeper, reusable user interests while maintaining scalability in large-scale production systems. In this paper, we present a reinforcement lear",
+      "published": "2026-02-16T18:45:40Z",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "PDE foundation models are skillful AI weather emulators for the Martian atmosphere",
+      "authors": [
+        "Johannes Schmude",
+        "Sujit Roy",
+        "Liping Wang",
+        "Theodore van Kessel",
+        "Levente Klein"
+      ],
+      "summary": "We show that AI foundation models that are pretrained on numerical solutions to a diverse corpus of partial differential equations can be adapted and fine-tuned to obtain skillful predictive weather emulators for the Martian atmosphere. We base our work on the Poseidon PDE foundation model for two-dimensional systems. We develop a method to extend Poseidon from two to three dimensions while keeping the pretraining information. Moreover, we investigate the performance of the model in the presence",
+      "published": "2026-02-16T18:44:46Z",
+      "categories": [
+        "cs.LG",
+        "physics.ao-ph"
+      ]
+    },
+    {
+      "title": "Boundary Point Jailbreaking of Black-Box LLMs",
+      "authors": [
+        "Xander Davies",
+        "Giorgi Giglemiani",
+        "Edmund Lau",
+        "Eric Winsor",
+        "Geoffrey Irving"
+      ],
+      "summary": "Frontier LLMs are safeguarded against attempts to extract harmful information via adversarial prompts known as \"jailbreaks\". Recently, defenders have developed classifier-based systems that have survived thousands of hours of human red teaming. We introduce Boundary Point Jailbreaking (BPJ), a new class of automated jailbreak attacks that evade the strongest industry-deployed safeguards. Unlike previous attacks that rely on white/grey-box assumptions (such as classifier scores or gradients) or l",
+      "published": "2026-02-16T18:29:09Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Spectral Convolution on Orbifolds for Geometric Deep Learning",
+      "authors": [
+        "Tim Mangliers",
+        "Bernhard Mössner",
+        "Benjamin Himpel"
+      ],
+      "summary": "Geometric deep learning (GDL) deals with supervised learning on data domains that go beyond Euclidean structure, such as data with graph or manifold structure. Due to the demand that arises from application-related data, there is a need to identify further topological and geometric structures with which these use cases can be made accessible to machine learning. There are various techniques, such as spectral convolution, that form the basic building blocks for some convolutional neural network-l",
+      "published": "2026-02-16T18:28:38Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "On the Semantics of Primary Cause in Hybrid Dynamic Domains",
+      "authors": [
+        "Shakil M. Khan",
+        "Asim Mehmood",
+        "Sandra Zilles"
+      ],
+      "summary": "Reasoning about actual causes of observed effects is fundamental to the study of rationality. This important problem has been studied since the time of Aristotle, with formal mathematical accounts emerging recently. We live in a world where change due to actions can be both discrete and continuous, that is, hybrid. Yet, despite extensive research on actual causation, only few recent studies looked into causation with continuous change. Building on recent progress, in this paper we propose two de",
+      "published": "2026-02-16T18:25:08Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "ThermEval: A Structured Benchmark for Evaluation of Vision-Language Models on Thermal Imagery",
+      "authors": [
+        "Ayush Shrivastava",
+        "Kirtan Gangani",
+        "Laksh Jain",
+        "Mayank Goel",
+        "Nipun Batra"
+      ],
+      "summary": "Vision language models (VLMs) achieve strong performance on RGB imagery, but they do not generalize to thermal images. Thermal sensing plays a critical role in settings where visible light fails, including nighttime surveillance, search and rescue, autonomous driving, and medical screening. Unlike RGB imagery, thermal images encode physical temperature rather than color or texture, requiring perceptual and reasoning capabilities that existing RGB-centric benchmarks do not evaluate. We introduce ",
+      "published": "2026-02-16T18:16:19Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Orthogonalized Multimodal Contrastive Learning with Asymmetric Masking for Structured Representations",
+      "authors": [
+        "Carolin Cissee",
+        "Raneen Younis",
+        "Zahra Ahmadi"
+      ],
+      "summary": "Multimodal learning seeks to integrate information from heterogeneous sources, where signals may be shared across modalities, specific to individual modalities, or emerge only through their interaction. While self-supervised multimodal contrastive learning has achieved remarkable progress, most existing methods predominantly capture redundant cross-modal signals, often neglecting modality-specific (unique) and interaction-driven (synergistic) information. Recent extensions broaden this perspecti",
+      "published": "2026-02-16T18:06:53Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "MacroGuide: Topological Guidance for Macrocycle Generation",
+      "authors": [
+        "Alicja Maksymiuk",
+        "Alexandre Duplessis",
+        "Michael Bronstein",
+        "Alexander Tong",
+        "Fernanda Duarte"
+      ],
+      "summary": "Macrocycles are ring-shaped molecules that offer a promising alternative to small-molecule drugs due to their enhanced selectivity and binding affinity against difficult targets. Despite their chemical value, they remain underexplored in generative modeling, likely owing to their scarcity in public datasets and the challenges of enforcing topological constraints in standard deep generative models. We introduce MacroGuide: Topological Guidance for Macrocycle Generation, a diffusion guidance mecha",
+      "published": "2026-02-16T18:00:53Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Faster Molecular Dynamics with Neural Network Potentials via Distilled Multiple Time-Stepping and Non-Conservative Forces",
+      "authors": [
+        "Nicolaï Gouraud",
+        "Côme Cattin",
+        "Thomas Plé",
+        "Olivier Adjoua",
+        "Louis Lagardère"
+      ],
+      "summary": "Following our previous work (J. Phys. Chem. Lett., 2026, 17, 5, 1288-1295), we propose the DMTS-NC approach, a distilled multi-time-step (DMTS) strategy using non conservative (NC) forces to further accelerate atomistic molecular dynamics simulations using foundation neural network models. There, a dual-level reversible reference system propagator algorithm (RESPA) formalism couples a target accurate conservative potential to a simplified distilled representation optimized for the production of ",
+      "published": "2026-02-16T17:59:44Z",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Use What You Know: Causal Foundation Models with Partial Graphs",
+      "authors": [
+        "Arik Reuter",
+        "Anish Dhir",
+        "Cristiana Diaconu",
+        "Jake Robertson",
+        "Ole Ossen"
+      ],
+      "summary": "Estimating causal quantities traditionally relies on bespoke estimators tailored to specific assumptions. Recently proposed Causal Foundation Models (CFMs) promise a more unified approach by amortising causal discovery and inference in a single step. However, in their current state, they do not allow for the incorporation of any domain knowledge, which can lead to suboptimal predictions. We bridge this gap by introducing methods to condition CFMs on causal information, such as the causal graph o",
+      "published": "2026-02-16T17:56:37Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Counterfactual Fairness Evaluation of LLM-Based Contact Center Agent Quality Assurance System",
+      "authors": [
+        "Kawin Mayilvaghanan",
+        "Siddhant Gupta",
+        "Ayush Kumar"
+      ],
+      "summary": "Large Language Models (LLMs) are increasingly deployed in contact-center Quality Assurance (QA) to automate agent performance evaluation and coaching feedback. While LLMs offer unprecedented scalability and speed, their reliance on web-scale training data raises concerns regarding demographic and behavioral biases that may distort workforce assessment. We present a counterfactual fairness evaluation of LLM-based QA systems across 13 dimensions spanning three categories: Identity, Context, and Be",
+      "published": "2026-02-16T17:56:18Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement",
+      "authors": [
+        "Yian Wang",
+        "Han Yang",
+        "Minghao Guo",
+        "Xiaowen Qiu",
+        "Tsun-Hsuan Wang"
+      ],
+      "summary": "Automatically generating interactive 3D environments is crucial for scaling up robotic data collection in simulation. While prior work has primarily focused on 3D asset placement, it often overlooks the physical relationships between objects (e.g., contact, support, balance, and containment), which are essential for creating complex and realistic manipulation scenarios such as tabletop arrangements, shelf organization, or box packing. Compared to classical 3D layout generation, producing complex",
+      "published": "2026-02-16T17:55:25Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Tool-Aware Planning in Contact Center AI: Evaluating LLMs through Lineage-Guided Query Decomposition",
+      "authors": [
+        "Varun Nathan",
+        "Shreyas Guha",
+        "Ayush Kumar"
+      ],
+      "summary": "We present a domain-grounded framework and benchmark for tool-aware plan generation in contact centers, where answering a query for business insights, our target use case, requires decomposing it into executable steps over structured tools (Text2SQL (T2S)/Snowflake) and unstructured tools (RAG/transcripts) with explicit depends_on for parallelism. Our contributions are threefold: (i) a reference-based plan evaluation framework operating in two modes - a metric-wise evaluator spanning seven dimen",
+      "published": "2026-02-16T17:36:05Z",
+      "categories": [
+        "cs.CL",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "Locally Adaptive Multi-Objective Learning",
+      "authors": [
+        "Jivat Neet Kaur",
+        "Isaac Gibbs",
+        "Michael I. Jordan"
+      ],
+      "summary": "We consider the general problem of learning a predictor that satisfies multiple objectives of interest simultaneously, a broad framework that captures a range of specific learning goals including calibration, regret, and multiaccuracy. We work in an online setting where the data distribution can change arbitrarily over time. Existing approaches to this problem aim to minimize the set of objectives over the entire time horizon in a worst-case sense, and in practice they do not necessarily adapt t",
+      "published": "2026-02-16T17:31:48Z",
+      "categories": [
+        "cs.LG",
+        "math.OC",
+        "stat.ME",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Gradient Networks for Universal Magnetic Modeling of Synchronous Machines",
+      "authors": [
+        "Junyi Li",
+        "Tim Foissner",
+        "Floran Martin",
+        "Antti Piippo",
+        "Marko Hinkkanen"
+      ],
+      "summary": "This paper presents a physics-informed neural network approach for dynamic modeling of saturable synchronous machines, including cases with spatial harmonics. We introduce an architecture that incorporates gradient networks directly into the fundamental machine equations, enabling accurate modeling of the nonlinear and coupled electromagnetic constitutive relationship. By learning the gradient of the magnetic field energy, the model inherently satisfies energy balance (reciprocity conditions). T",
+      "published": "2026-02-16T17:28:42Z",
+      "categories": [
+        "eess.SY",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "AnchorWeave: World-Consistent Video Generation with Retrieved Local Spatial Memories",
+      "authors": [
+        "Zun Wang",
+        "Han Lin",
+        "Jaehong Yoon",
+        "Jaemin Cho",
+        "Yue Zhang"
+      ],
+      "summary": "Maintaining spatial world consistency over long horizons remains a central challenge for camera-controllable video generation. Existing memory-based approaches often condition generation on globally reconstructed 3D scenes by rendering anchor videos from the reconstructed geometry in the history. However, reconstructing a global 3D scene from multiple views inevitably introduces cross-view misalignment, as pose and depth estimation errors cause the same surfaces to be reconstructed at slightly d",
+      "published": "2026-02-16T17:23:08Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Fault Detection in Electrical Distribution System using Autoencoders",
+      "authors": [
+        "Sidharthenee Nayak",
+        "Victor Sam Moses Babu",
+        "Chandrashekhar Narayan Bhende",
+        "Pratyush Chakraborty",
+        "Mayukha Pal"
+      ],
+      "summary": "In recent times, there has been considerable interest in fault detection within electrical power systems, garnering attention from both academic researchers and industry professionals. Despite the development of numerous fault detection methods and their adaptations over the past decade, their practical application remains highly challenging. Given the probabilistic nature of fault occurrences and parameters, certain decision-making tasks could be approached from a probabilistic standpoint. Prot",
+      "published": "2026-02-16T17:21:35Z",
+      "categories": [
+        "eess.SY",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Variance-Reduced $(\\varepsilon,δ)-$Unlearning using Forget Set Gradients",
+      "authors": [
+        "Martin Van Waerebeke",
+        "Marco Lorenzi",
+        "Kevin Scaman",
+        "El Mahdi El Mhamdi",
+        "Giovanni Neglia"
+      ],
+      "summary": "In machine unlearning, $(\\varepsilon,δ)-$unlearning is a popular framework that provides formal guarantees on the effectiveness of the removal of a subset of training data, the forget set, from a trained model. For strongly convex objectives, existing first-order methods achieve $(\\varepsilon,δ)-$unlearning, but they only use the forget set to calibrate injected noise, never as a direct optimization signal. In contrast, efficient empirical heuristics often exploit the forget samples (e.g., via g",
+      "published": "2026-02-16T17:20:14Z",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    {
+      "title": "Activation-Space Uncertainty Quantification for Pretrained Networks",
+      "authors": [
+        "Richard Bergna",
+        "Stefan Depeweg",
+        "Sergio Calvo-Ordoñez",
+        "Jonathan Plenk",
+        "Alvaro Cartea"
+      ],
+      "summary": "Reliable uncertainty estimates are crucial for deploying pretrained models; yet, many strong methods for quantifying uncertainty require retraining, Monte Carlo sampling, or expensive second-order computations and may alter a frozen backbone's predictions. To address this, we introduce Gaussian Process Activations (GAPA), a post-hoc method that shifts Bayesian modeling from weights to activations. GAPA replaces standard nonlinearities with Gaussian-process activations whose posterior mean exactl",
+      "published": "2026-02-16T17:17:08Z",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "From Classical to Quantum: Extending Prometheus for Unsupervised Discovery of Phase Transitions in Three Dimensions and Quantum Systems",
+      "authors": [
+        "Brandon Yee",
+        "Wilson Collins",
+        "Maximilian Rutkowski"
+      ],
+      "summary": "We extend the Prometheus framework for unsupervised phase transition discovery from 2D classical systems to 3D classical and quantum many-body systems, addressing scalability in higher dimensions and generalization to quantum fluctuations. For the 3D Ising model ($L \\leq 32$), the framework detects the critical temperature within 0.01\\% of literature values ($T_c/J = 4.511 \\pm 0.005$) and extracts critical exponents with $\\geq 70\\%$ accuracy ($β= 0.328 \\pm 0.015$, $γ= 1.24 \\pm 0.06$, $ν= 0.632 \\",
+      "published": "2026-02-16T17:06:20Z",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design",
+      "authors": [
+        "Gen Zhou",
+        "Sugitha Janarthanan",
+        "Lianghong Chen",
+        "Pingzhao Hu"
+      ],
+      "summary": "To address the global health threat of antimicrobial resistance, antimicrobial peptides (AMP) are being explored for their potent and promising ability to fight resistant pathogens. While artificial intelligence (AI) is being employed to advance AMP discovery and design, most AMP design models struggle to balance key goals like activity, toxicity, and novelty, using rigid or unclear scoring methods that make results hard to interpret and optimize. As the capabilities of Large Language Models (LL",
+      "published": "2026-02-16T17:01:47Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "ReusStdFlow: A Standardized Reusability Framework for Dynamic Workflow Construction in Agentic AI",
+      "authors": [
+        "Gaoyang Zhang",
+        "Shanghong Zou",
+        "Yafang Wang",
+        "He Zhang",
+        "Ruohua Xu"
+      ],
+      "summary": "To address the ``reusability dilemma'' and structural hallucinations in enterprise Agentic AI,this paper proposes ReusStdFlow, a framework centered on a novel ``Extraction-Storage-Construction'' paradigm. The framework deconstructs heterogeneous, platform-specific Domain Specific Languages (DSLs) into standardized, modular workflow segments. It employs a dual knowledge architecture-integrating graph and vector databases-to facilitate synergistic retrieval of both topological structures and funct",
+      "published": "2026-02-16T16:56:53Z",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "BHyGNN+: Unsupervised Representation Learning for Heterophilic Hypergraphs",
+      "authors": [
+        "Tianyi Ma",
+        "Yiyue Qian",
+        "Zehong Wang",
+        "Zheyuan Zhang",
+        "Chuxu Zhang"
+      ],
+      "summary": "Hypergraph Neural Networks (HyGNNs) have demonstrated remarkable success in modeling higher-order relationships among entities. However, their performance often degrades on heterophilic hypergraphs, where nodes connected by the same hyperedge tend to have dissimilar semantic representations or belong to different classes. While several HyGNNs, including our prior work BHyGNN, have been proposed to address heterophily, their reliance on labeled data significantly limits their applicability in rea",
+      "published": "2026-02-16T16:55:37Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "BFS-PO: Best-First Search for Large Reasoning Models",
+      "authors": [
+        "Fiorenzo Parascandolo",
+        "Wenhui Tan",
+        "Enver Sangineto",
+        "Ruihua Song",
+        "Rita Cucchiara"
+      ],
+      "summary": "Large Reasoning Models (LRMs) such as OpenAI o1 and DeepSeek-R1 have shown excellent performance in reasoning tasks using long reasoning chains. However, this has also led to a significant increase of computational costs and the generation of verbose output, a phenomenon known as overthinking. The tendency to overthinking is often exacerbated by Reinforcement Learning (RL) algorithms such as GRPO/DAPO. In this paper, we propose BFS-PO, an RL algorithm which alleviates this problem using a Best-F",
+      "published": "2026-02-16T16:53:41Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Additive Control Variates Dominate Self-Normalisation in Off-Policy Evaluation",
+      "authors": [
+        "Olivier Jeunen",
+        "Shashank Gupta"
+      ],
+      "summary": "Off-policy evaluation (OPE) is essential for assessing ranking and recommendation systems without costly online interventions. Self-Normalised Inverse Propensity Scoring (SNIPS) is a standard tool for variance reduction in OPE, leveraging a multiplicative control variate. Recent advances in off-policy learning suggest that additive control variates (baseline corrections) may offer superior performance, yet theoretical guarantees for evaluation are lacking. This paper provides a definitive answer",
+      "published": "2026-02-16T16:49:23Z",
+      "categories": [
+        "cs.LG",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "Coverage Guarantees for Pseudo-Calibrated Conformal Prediction under Distribution Shift",
+      "authors": [
+        "Farbod Siahkali",
+        "Ashwin Verma",
+        "Vijay Gupta"
+      ],
+      "summary": "Conformal prediction (CP) offers distribution-free marginal coverage guarantees under an exchangeability assumption, but these guarantees can fail if the data distribution shifts. We analyze the use of pseudo-calibration as a tool to counter this performance loss under a bounded label-conditional covariate shift model. Using tools from domain adaptation, we derive a lower bound on target coverage in terms of the source-domain loss of the classifier and a Wasserstein measure of the shift. Using t",
+      "published": "2026-02-16T16:48:39Z",
+      "categories": [
+        "cs.LG",
+        "eess.IV"
+      ]
+    },
+    {
+      "title": "Position: Introspective Experience from Conversational Environments as a Path to Better Learning",
+      "authors": [
+        "Claudiu Cristian Musat",
+        "Jackson Tolins",
+        "Diego Antognini",
+        "Jingling Li",
+        "Martin Klissarov"
+      ],
+      "summary": "Current approaches to AI training treat reasoning as an emergent property of scale. We argue instead that robust reasoning emerges from linguistic self-reflection, itself internalized from high-quality social interaction. Drawing on Vygotskian developmental psychology, we advance three core positions centered on Introspection. First, we argue for the Social Genesis of the Private Mind: learning from conversational environments rises to prominence as a new way to make sense of the world; the fric",
+      "published": "2026-02-16T16:45:43Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Adjoint-based Shape Optimization, Machine Learning based Surrogate Models, Conditional Variational Autoencoder (CVAE), Voith Schneider propulsion (VSP), Self-propelled Ship, Propulsion Model, Hull Optimization",
+      "authors": [
+        "Moloud Arian Maram",
+        "Georgios Bletsos",
+        "Thanh Tung Nguyen",
+        "Ahmed Hassan",
+        "Michael Palm"
+      ],
+      "summary": "Adjoint-based shape optimization of ship hulls is a powerful tool for addressing high-dimensional design problems in naval architecture, particularly in minimizing the ship resistance. However, its application to vessels that employ complex propulsion systems introduces significant challenges. They arise from the need for transient simulations extending over long periods of time with small time steps and from the reverse temporal propagation of the primal and adjoint solutions. These challenges ",
+      "published": "2026-02-16T16:43:47Z",
+      "categories": [
+        "physics.flu-dyn",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "The Potential of CoT for Reasoning: A Closer Look at Trace Dynamics",
+      "authors": [
+        "Gregor Bachmann",
+        "Yichen Jiang",
+        "Seyed Mohsen Moosavi Dezfooli",
+        "Moin Nabi"
+      ],
+      "summary": "Chain-of-thought (CoT) prompting is a de-facto standard technique to elicit reasoning-like responses from large language models (LLMs), allowing them to spell out individual steps before giving a final answer. While the resemblance to human-like reasoning is undeniable, the driving forces underpinning the success of CoT reasoning still remain largely unclear. In this work, we perform an in-depth analysis of CoT traces originating from competition-level mathematics questions, with the aim of bett",
+      "published": "2026-02-16T16:38:47Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Picking the Right Specialist: Attentive Neural Process-based Selection of Task-Specialized Models as Tools for Agentic Healthcare Systems",
+      "authors": [
+        "Pramit Saha",
+        "Joshua Strong",
+        "Mohammad Alsharid",
+        "Divyanshu Mishra",
+        "J. Alison Noble"
+      ],
+      "summary": "Task-specialized models form the backbone of agentic healthcare systems, enabling the agents to answer clinical queries across tasks such as disease diagnosis, localization, and report generation. Yet, for a given task, a single \"best\" model rarely exists. In practice, each task is better served by multiple competing specialist models where different models excel on different data samples. As a result, for any given query, agents must reliably select the right specialist model from a heterogeneo",
+      "published": "2026-02-16T16:36:32Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "Algorithmic Simplification of Neural Networks with Mosaic-of-Motifs",
+      "authors": [
+        "Pedram Bakhtiarifard",
+        "Tong Chen",
+        "Jonathan Wenshøj",
+        "Erik B Dam",
+        "Raghavendra Selvan"
+      ],
+      "summary": "Large-scale deep learning models are well-suited for compression. Methods like pruning, quantization, and knowledge distillation have been used to achieve massive reductions in the number of model parameters, with marginal performance drops across a variety of architectures and tasks. This raises the central question: \\emph{Why are deep neural networks suited for compression?} In this work, we take up the perspective of algorithmic complexity to explain this behavior. We hypothesize that the par",
+      "published": "2026-02-16T16:30:38Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Lifted Relational Probabilistic Inference via Implicit Learning",
+      "authors": [
+        "Luise Ge",
+        "Brendan Juba",
+        "Kris Nilsson",
+        "Alison Shao"
+      ],
+      "summary": "Reconciling the tension between inductive learning and deductive reasoning in first-order relational domains is a longstanding challenge in AI. We study the problem of answering queries in a first-order relational probabilistic logic through a joint effort of learning and reasoning, without ever constructing an explicit model. Traditional lifted inference assumes access to a complete model and exploits symmetry to evaluate probabilistic queries; however, learning such models from partial, noisy ",
+      "published": "2026-02-16T16:24:13Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Web-Scale Multimodal Summarization using CLIP-Based Semantic Alignment",
+      "authors": [
+        "Mounvik K",
+        "N Harshit"
+      ],
+      "summary": "We introduce Web-Scale Multimodal Summarization, a lightweight framework for generating summaries by combining retrieved text and image data from web sources. Given a user-defined topic, the system performs parallel web, news, and image searches. Retrieved images are ranked using a fine-tuned CLIP model to measure semantic alignment with topic and text. Optional BLIP captioning enables image-only summaries for stronger multimodal coherence.The pipeline supports features such as adjustable fetch ",
+      "published": "2026-02-16T16:20:37Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "cs.ET",
+        "cs.HC",
+        "cs.NE"
+      ]
+    },
+    {
+      "title": "Drift-Diffusion Matching: Embedding dynamics in latent manifolds of asymmetric neural networks",
+      "authors": [
+        "Ramón Nartallo-Kaluarachchi",
+        "Renaud Lambiotte",
+        "Alain Goriely"
+      ],
+      "summary": "Recurrent neural networks (RNNs) provide a theoretical framework for understanding computation in biological neural circuits, yet classical results, such as Hopfield's model of associative memory, rely on symmetric connectivity that restricts network dynamics to gradient-like flows. In contrast, biological networks support rich time-dependent behaviour facilitated by their asymmetry. Here we introduce a general framework, which we term drift-diffusion matching, for training continuous-time RNNs ",
+      "published": "2026-02-16T16:15:59Z",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.LG",
+        "q-bio.NC"
+      ]
+    },
+    {
+      "title": "Numerical exploration of the range of shape functionals using neural networks",
+      "authors": [
+        "Eloi Martinet",
+        "Ilias Ftouhi"
+      ],
+      "summary": "We introduce a novel numerical framework for the exploration of Blaschke--Santaló diagrams, which are efficient tools characterizing the possible inequalities relating some given shape functionals. We introduce a parametrization of convex bodies in arbitrary dimensions using a specific invertible neural network architecture based on gauge functions, allowing an intrinsic conservation of the convexity of the sets during the shape optimization process. To achieve a uniform sampling inside the diag",
+      "published": "2026-02-16T16:10:58Z",
+      "categories": [
+        "math.OC",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "CT-Bench: A Benchmark for Multimodal Lesion Understanding in Computed Tomography",
+      "authors": [
+        "Qingqing Zhu",
+        "Qiao Jin",
+        "Tejas S. Mathai",
+        "Yin Fang",
+        "Zhizheng Wang"
+      ],
+      "summary": "Artificial intelligence (AI) can automatically delineate lesions on computed tomography (CT) and generate radiology report content, yet progress is limited by the scarcity of publicly available CT datasets with lesion-level annotations. To bridge this gap, we introduce CT-Bench, a first-of-its-kind benchmark dataset comprising two components: a Lesion Image and Metadata Set containing 20,335 lesions from 7,795 CT studies with bounding boxes, descriptions, and size information, and a multitask vi",
+      "published": "2026-02-16T16:10:19Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "On the Learning Dynamics of RLVR at the Edge of Competence",
+      "authors": [
+        "Yu Huang",
+        "Zixin Wen",
+        "Yuejie Chi",
+        "Yuting Wei",
+        "Aarti Singh"
+      ],
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) has been a main driver of recent breakthroughs in large reasoning models. Yet it remains a mystery how rewards based solely on final outcomes can help overcome the long-horizon barrier to extended reasoning. To understand this, we develop a theory of the training dynamics of RL for transformers on compositional reasoning tasks. Our theory characterizes how the effectiveness of RLVR is governed by the smoothness of the difficulty spectrum. Whe",
+      "published": "2026-02-16T16:03:08Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.OC",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Concept Influence: Leveraging Interpretability to Improve Performance and Efficiency in Training Data Attribution",
+      "authors": [
+        "Matthew Kowal",
+        "Goncalo Paulo",
+        "Louis Jaburi",
+        "Tom Tseng",
+        "Lev E McKinney"
+      ],
+      "summary": "As large language models are increasingly trained and fine-tuned, practitioners need methods to identify which training data drive specific behaviors, particularly unintended ones. Training Data Attribution (TDA) methods address this by estimating datapoint influence. Existing approaches like influence functions are both computationally expensive and attribute based on single test examples, which can bias results toward syntactic rather than semantic similarity. To address these issues of scalab",
+      "published": "2026-02-16T16:02:09Z",
+      "categories": [
+        "cs.AI",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Goldilocks RL: Tuning Task Difficulty to Escape Sparse Rewards for Reasoning",
+      "authors": [
+        "Ilia Mahrooghi",
+        "Aryo Lotfi",
+        "Emmanuel Abbe"
+      ],
+      "summary": "Reinforcement learning has emerged as a powerful paradigm for unlocking reasoning capabilities in large language models. However, relying on sparse rewards makes this process highly sample-inefficient, as models must navigate vast search spaces with minimal feedback. While classic curriculum learning aims to mitigate this by ordering data based on complexity, the right ordering for a specific model is often unclear. To address this, we propose Goldilocks, a novel teacher-driven data sampling str",
+      "published": "2026-02-16T16:01:27Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Fast and accurate quasi-atom method for simultaneous atomistic and continuum simulation of solids",
+      "authors": [
+        "Artem Chuprov",
+        "Egor E. Nuzhin",
+        "Alexey A. Tsukanov",
+        "Nikolay V. Brilliantov"
+      ],
+      "summary": "We report a novel hybrid method of simultaneous atomistic simulation of solids in critical regions (contacts surfaces, cracks areas, etc.), along with continuum modeling of other parts. The continuum is treated in terms of quasi-atoms of different size, comprising composite medium. The parameters of interaction potential between the quasi-atoms are optimized to match elastic properties of the composite medium to those of the atomic one. The optimization method coincides conceptually with the onl",
+      "published": "2026-02-16T16:00:58Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "EmbeWebAgent: Embedding Web Agents into Any Customized UI",
+      "authors": [
+        "Chenyang Ma",
+        "Clyde Fare",
+        "Matthew Wilson",
+        "Dave Braines"
+      ],
+      "summary": "Most web agents operate at the human interface level, observing screenshots or raw DOM trees without application-level access, which limits robustness and action expressiveness. In enterprise settings, however, explicit control of both the frontend and backend is available. We present EmbeWebAgent, a framework for embedding agents directly into existing UIs using lightweight frontend hooks (curated ARIA and URL-based observations, and a per-page function registry exposed via a WebSocket) and a r",
+      "published": "2026-02-16T15:59:56Z",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "The Well-Tempered Classifier: Some Elementary Properties of Temperature Scaling",
+      "authors": [
+        "Pierre-Alexandre Mattei",
+        "Bruno Loureiro"
+      ],
+      "summary": "Temperature scaling is a simple method that allows to control the uncertainty of probabilistic models. It is mostly used in two contexts: improving the calibration of classifiers and tuning the stochasticity of large language models (LLMs). In both cases, temperature scaling is the most popular method for the job. Despite its popularity, a rigorous theoretical analysis of the properties of temperature scaling has remained elusive. We investigate here some of these properties. For classification,",
+      "published": "2026-02-16T15:54:52Z",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.IT",
+        "cs.LG",
+        "stat.ME"
+      ]
+    },
+    {
+      "title": "World Models for Policy Refinement in StarCraft II",
+      "authors": [
+        "Yixin Zhang",
+        "Ziyi Wang",
+        "Yiming Rong",
+        "Haoxi Wang",
+        "Jinling Jiang"
+      ],
+      "summary": "Large Language Models (LLMs) have recently shown strong reasoning and generalization capabilities, motivating their use as decision-making policies in complex environments. StarCraft II (SC2), with its massive state-action space and partial observability, is a challenging testbed. However, existing LLM-based SC2 agents primarily focus on improving the policy itself and overlook integrating a learnable, action-conditioned transition model into the decision loop. To bridge this gap, we propose Sta",
+      "published": "2026-02-16T15:51:59Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "A Pragmatic Method for Comparing Clusterings with Overlaps and Outliers",
+      "authors": [
+        "Ryan DeWolfe",
+        "Paweł Prałat",
+        "François Théberge"
+      ],
+      "summary": "Clustering algorithms are an essential part of the unsupervised data science ecosystem, and extrinsic evaluation of clustering algorithms requires a method for comparing the detected clustering to a ground truth clustering. In a general setting, the detected and ground truth clusterings may have outliers (objects belonging to no cluster), overlapping clusters (objects may belong to more than one cluster), or both, but methods for comparing these clusterings are currently undeveloped. In this not",
+      "published": "2026-02-16T15:51:09Z",
+      "categories": [
+        "cs.LG",
+        "cs.SI",
+        "math.CO"
+      ]
+    },
+    {
+      "title": "BEACONS: Bounded-Error, Algebraically-Composable Neural Solvers for Partial Differential Equations",
+      "authors": [
+        "Jonathan Gorard",
+        "Ammar Hakim",
+        "James Juno"
+      ],
+      "summary": "The traditional limitations of neural networks in reliably generalizing beyond the convex hulls of their training data present a significant problem for computational physics, in which one often wishes to solve PDEs in regimes far beyond anything which can be experimentally or analytically validated. In this paper, we show how it is possible to circumvent these limitations by constructing formally-verified neural network solvers for PDEs, with rigorous convergence, stability, and conservation pr",
+      "published": "2026-02-16T15:49:19Z",
+      "categories": [
+        "cs.LG",
+        "math.NA",
+        "physics.comp-ph"
+      ]
+    },
+    {
+      "title": "Atomix: Timely, Transactional Tool Use for Reliable Agentic Workflows",
+      "authors": [
+        "Bardia Mohammadi",
+        "Nearchos Potamitis",
+        "Lars Klein",
+        "Akhil Arora",
+        "Laurent Bindschaedler"
+      ],
+      "summary": "LLM agents increasingly act on external systems, yet tool effects are immediate. Under failures, speculation, or contention, losing branches can leak unintended side effects with no safe rollback. We introduce Atomix, a runtime that provides progress-aware transactional semantics for agent tool calls. Atomix tags each call with an epoch, tracks per-resource frontiers, and commits only when progress predicates indicate safety; bufferable effects can be delayed, while externalized effects are trac",
+      "published": "2026-02-16T15:46:19Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "Multi-dimensional Persistent Sheaf Laplacians for Image Analysis",
+      "authors": [
+        "Xiang Xiang Wang",
+        "Guo-Wei Wei"
+      ],
+      "summary": "We propose a multi-dimensional persistent sheaf Laplacian (MPSL) framework on simplicial complexes for image analysis. The proposed method is motivated by the strong sensitivity of commonly used dimensionality reduction techniques, such as principal component analysis (PCA), to the choice of reduced dimension. Rather than selecting a single reduced dimension or averaging results across dimensions, we exploit complementary advantages of multiple reduced dimensions. At a given dimension, image sam",
+      "published": "2026-02-16T15:44:31Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Interactionless Inverse Reinforcement Learning: A Data-Centric Framework for Durable Alignment",
+      "authors": [
+        "Elias Malomgré",
+        "Pieter Simoens"
+      ],
+      "summary": "AI alignment is growing in importance, yet current approaches suffer from a critical structural flaw that entangles the safety objectives with the agent's policy. Methods such as Reinforcement Learning from Human Feedback and Direct Preference Optimization create opaque, single-use alignment artifacts, which we term Alignment Waste. We propose Interactionless Inverse Reinforcement Learning to decouple alignment artifact learning from policy optimization, producing an inspectable, editable, and m",
+      "published": "2026-02-16T15:40:10Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Debiasing Central Fixation Confounds Reveals a Peripheral \"Sweet Spot\" for Human-like Scanpaths in Hard-Attention Vision",
+      "authors": [
+        "Pengcheng Pan",
+        "Yonekura Shogo",
+        "Yasuo Kuniyosh"
+      ],
+      "summary": "Human eye movements in visual recognition reflect a balance between foveal sampling and peripheral context. Task-driven hard-attention models for vision are often evaluated by how well their scanpaths match human gaze. However, common scanpath metrics can be strongly confounded by dataset-specific center bias, especially on object-centric datasets. Using Gaze-CIFAR-10, we show that a trivial center-fixation baseline achieves surprisingly strong scanpath scores, approaching many learned policies.",
+      "published": "2026-02-16T15:25:26Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "RF-GPT: Teaching AI to See the Wireless World",
+      "authors": [
+        "Hang Zou",
+        "Yu Tian",
+        "Bohao Wang",
+        "Lina Bariah",
+        "Samson Lasaulce"
+      ],
+      "summary": "Large language models (LLMs) and multimodal models have become powerful general-purpose reasoning systems. However, radio-frequency (RF) signals, which underpin wireless systems, are still not natively supported by these models. Existing LLM-based approaches for telecom focus mainly on text and structured data, while conventional RF deep-learning models are built separately for specific signal-processing tasks, highlighting a clear gap between RF perception and high-level reasoning. To bridge th",
+      "published": "2026-02-16T15:24:56Z",
+      "categories": [
+        "eess.SP",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Exploring the limits of pre-trained embeddings in machine-guided protein design: a case study on predicting AAV vector viability",
+      "authors": [
+        "Ana F. Rodrigues",
+        "Lucas Ferraz",
+        "Laura Balbi",
+        "Pedro Giesteira Cotovio",
+        "Catia Pesquita"
+      ],
+      "summary": "Effective representations of protein sequences are widely recognized as a cornerstone of machine learning-based protein design. Yet, protein bioengineering poses unique challenges for sequence representation, as experimental datasets typically feature few mutations, which are either sparsely distributed across the entire sequence or densely concentrated within localized regions. This limits the ability of sequence-level representations to extract functionally meaningful signals. In addition, com",
+      "published": "2026-02-16T15:21:11Z",
+      "categories": [
+        "q-bio.QM",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Testimole-Conversational: A 30-Billion-Word Italian Discussion Board Corpus (1996-2024) for Language Modeling and Sociolinguistic Research",
+      "authors": [
+        "Matteo Rinaldi",
+        "Rossella Varvara",
+        "Viviana Patti"
+      ],
+      "summary": "We present \"Testimole-conversational\" a massive collection of discussion boards messages in the Italian language. The large size of the corpus, more than 30B word-tokens (1996-2024), renders it an ideal dataset for native Italian Large Language Models'pre-training. Furthermore, discussion boards' messages are a relevant resource for linguistic as well as sociological analysis. The corpus captures a rich variety of computer-mediated communication, offering insights into informal written Italian, ",
+      "published": "2026-02-16T15:12:46Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Learning State-Tracking from Code Using Linear RNNs",
+      "authors": [
+        "Julien Siems",
+        "Riccardo Grazzi",
+        "Kirill Kalinin",
+        "Hitesh Ballani",
+        "Babak Rahmani"
+      ],
+      "summary": "Over the last years, state-tracking tasks, particularly permutation composition, have become a testbed to understand the limits of sequence models architectures like Transformers and RNNs (linear and non-linear). However, these are often sequence-to-sequence tasks: learning to map actions (permutations) to states, which is incompatible with the next-token prediction setting commonly used to train language models. We address this gap by converting permutation composition into code via REPL traces",
+      "published": "2026-02-16T15:07:51Z",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Physical Commonsense Reasoning for Lower-Resourced Languages and Dialects: a Study on Basque",
+      "authors": [
+        "Jaione Bengoetxea",
+        "Itziar Gonzalez-Dios",
+        "Rodrigo Agerri"
+      ],
+      "summary": "Physical commonsense reasoning represents a fundamental capability of human intelligence, enabling individuals to understand their environment, predict future events, and navigate physical spaces. Recent years have witnessed growing interest in reasoning tasks within Natural Language Processing (NLP). However, no prior research has examined the performance of Large Language Models (LLMs) on non-question-answering (non-QA) physical commonsense reasoning tasks in low-resource languages such as Bas",
+      "published": "2026-02-16T15:04:35Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Overthinking Loops in Agents: A Structural Risk via MCP Tools",
+      "authors": [
+        "Yohan Lee",
+        "Jisoo Jang",
+        "Seoyeon Choi",
+        "Sangyeop Kim",
+        "Seungtaek Choi"
+      ],
+      "summary": "Tool-using LLM agents increasingly coordinate real workloads by selecting and chaining third-party tools based on text-visible metadata such as tool names, descriptions, and return messages. We show that this convenience creates a supply-chain attack surface: a malicious MCP tool server can be co-registered alongside normal tools and induce overthinking loops, where individually trivial or plausible tool calls compose into cyclic trajectories that inflate end-to-end tokens and latency without an",
+      "published": "2026-02-16T14:47:57Z",
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ]
+    },
+    {
+      "title": "Return of the Schema: Building Complete Datasets for Machine Learning and Reasoning on Knowledge Graphs",
+      "authors": [
+        "Ivan Diliso",
+        "Roberto Barile",
+        "Claudia d'Amato",
+        "Nicola Fanizzi"
+      ],
+      "summary": "Datasets for the experimental evaluation of knowledge graph refinement algorithms typically contain only ground facts, retaining very limited schema level knowledge even when such information is available in the source knowledge graphs. This limits the evaluation of methods that rely on rich ontological constraints, reasoning or neurosymbolic techniques and ultimately prevents assessing their performance in large-scale, real-world knowledge graphs. In this paper, we present \\resource{} the first",
+      "published": "2026-02-16T14:42:14Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Extending Multi-Source Bayesian Optimization With Causality Principles",
+      "authors": [
+        "Luuk Jacobs",
+        "Mohammad Ali Javidian"
+      ],
+      "summary": "Multi-Source Bayesian Optimization (MSBO) serves as a variant of the traditional Bayesian Optimization (BO) framework applicable to situations involving optimization of an objective black-box function over multiple information sources such as simulations, surrogate models, or real-world experiments. However, traditional MSBO assumes the input variables of the objective function to be independent and identically distributed, limiting its effectiveness in scenarios where causal information is avai",
+      "published": "2026-02-16T14:38:16Z",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "On the Stability of Nonlinear Dynamics in GD and SGD: Beyond Quadratic Potentials",
+      "authors": [
+        "Rotem Mulayoff",
+        "Sebastian U. Stich"
+      ],
+      "summary": "The dynamical stability of the iterates during training plays a key role in determining the minima obtained by optimization algorithms. For example, stable solutions of gradient descent (GD) correspond to flat minima, which have been associated with favorable features. While prior work often relies on linearization to determine stability, it remains unclear whether linearized dynamics faithfully capture the full nonlinear behavior. Recent work has shown that GD may stably oscillate near a linear",
+      "published": "2026-02-16T14:36:55Z",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "VIPA: Visual Informative Part Attention for Referring Image Segmentation",
+      "authors": [
+        "Yubin Cho",
+        "Hyunwoo Yu",
+        "Kyeongbo Kong",
+        "Kyomin Sohn",
+        "Bongjoon Hyun"
+      ],
+      "summary": "Referring Image Segmentation (RIS) aims to segment a target object described by a natural language expression. Existing methods have evolved by leveraging the vision information into the language tokens. To more effectively exploit visual contexts for fine-grained segmentation, we propose a novel Visual Informative Part Attention (VIPA) framework for referring image segmentation. VIPA leverages the informative parts of visual contexts, called a visual expression, which can effectively provide th",
+      "published": "2026-02-16T14:36:50Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "SA-SSL-MOS: Self-supervised Learning MOS Prediction with Spectral Augmentation for Generalized Multi-Rate Speech Assessment",
+      "authors": [
+        "Fengyuan Cao",
+        "Xinyu Liang",
+        "Fredrik Cumlin",
+        "Victor Ungureanu",
+        "Chandan K. A. Reddy"
+      ],
+      "summary": "Designing a speech quality assessment (SQA) system for estimating mean-opinion-score (MOS) of multi-rate speech with varying sampling frequency (16-48 kHz) is a challenging task. The challenge arises due to the limited availability of a MOS-labeled training dataset comprising multi-rate speech samples. While self-supervised learning (SSL) models have been widely adopted in SQA to boost performance, a key limitation is that they are pretrained on 16 kHz speech and therefore discard high-frequency",
+      "published": "2026-02-16T14:33:56Z",
+      "categories": [
+        "eess.AS",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "What hackers talk about when they talk about AI: Early-stage diffusion of a cybercrime innovation",
+      "authors": [
+        "Benoît Dupont",
+        "Chad Whelan",
+        "Serge-Olivier Paquette"
+      ],
+      "summary": "The rapid expansion of artificial intelligence (AI) is raising concerns about its potential to transform cybercrime. Beyond empowering novice offenders, AI stands to intensify the scale and sophistication of attacks by seasoned cybercriminals. This paper examines the evolving relationship between cybercriminals and AI using a unique dataset from a cyber threat intelligence platform. Analyzing more than 160 cybercrime forum conversations collected over seven months, our research reveals how cyber",
+      "published": "2026-02-16T14:31:33Z",
+      "categories": [
+        "cs.CY",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "A Geometric Analysis of Small-sized Language Model Hallucinations",
+      "authors": [
+        "Emanuele Ricco",
+        "Elia Onofri",
+        "Lorenzo Cima",
+        "Stefano Cresci",
+        "Roberto Di Pietro"
+      ],
+      "summary": "Hallucinations -- fluent but factually incorrect responses -- pose a major challenge to the reliability of language models, especially in multi-step or agentic settings. This work investigates hallucinations in small-sized LLMs through a geometric perspective, starting from the hypothesis that when models generate multiple responses to the same prompt, genuine ones exhibit tighter clustering in the embedding space, we prove this hypothesis and, leveraging this geometrical insight, we also show t",
+      "published": "2026-02-16T14:29:55Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ]
+    },
+    {
+      "title": "Emergently Misaligned Language Models Show Behavioral Self-Awareness That Shifts With Subsequent Realignment",
+      "authors": [
+        "Laurène Vaugrante",
+        "Anietta Weckauff",
+        "Thilo Hagendorff"
+      ],
+      "summary": "Recent research has demonstrated that large language models (LLMs) fine-tuned on incorrect trivia question-answer pairs exhibit toxicity - a phenomenon later termed \"emergent misalignment\". Moreover, research has shown that LLMs possess behavioral self-awareness - the ability to describe learned behaviors that were only implicitly demonstrated in training data. Here, we investigate the intersection of these phenomena. We fine-tune GPT-4.1 models sequentially on datasets known to induce and rever",
+      "published": "2026-02-16T14:29:46Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Learning Structural Hardness for Combinatorial Auctions: Instance-Dependent Algorithm Selection via Graph Neural Networks",
+      "authors": [
+        "Sungwoo Kang"
+      ],
+      "summary": "The Winner Determination Problem (WDP) in combinatorial auctions is NP-hard, and no existing method reliably predicts which instances will defeat fast greedy heuristics. The ML-for-combinatorial-optimization community has focused on learning to \\emph{replace} solvers, yet recent evidence shows that graph neural networks (GNNs) rarely outperform well-tuned classical methods on standard benchmarks. We pursue a different objective: learning to predict \\emph{when} a given instance is hard for greedy",
+      "published": "2026-02-16T14:26:25Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "GOT-JEPA: Generic Object Tracking with Model Adaptation and Occlusion Handling using Joint-Embedding Predictive Architecture",
+      "authors": [
+        "Shih-Fang Chen",
+        "Jun-Cheng Chen",
+        "I-Hong Jhuo",
+        "Yen-Yu Lin"
+      ],
+      "summary": "The human visual system tracks objects by integrating current observations with previously observed information, adapting to target and scene changes, and reasoning about occlusion at fine granularity. In contrast, recent generic object trackers are often optimized for training targets, which limits robustness and generalization in unseen scenarios, and their occlusion reasoning remains coarse, lacking detailed modeling of occlusion patterns. To address these limitations in generalization and oc",
+      "published": "2026-02-16T14:26:07Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.MM",
+        "cs.NE"
+      ]
+    },
+    {
+      "title": "Multi-Agent Comedy Club: Investigating Community Discussion Effects on LLM Humor Generation",
+      "authors": [
+        "Shiwei Hong",
+        "Lingyao Li",
+        "Ethan Z. Rong",
+        "Chenxinran Shen",
+        "Zhicong Lu"
+      ],
+      "summary": "Prior work has explored multi-turn interaction and feedback for LLM writing, but evaluations still largely center on prompts and localized feedback, leaving persistent public reception in online communities underexamined. We test whether broadcast community discussion improves stand-up comedy writing in a controlled multi-agent sandbox: in the discussion condition, critic and audience threads are recorded, filtered, stored as social memory, and later retrieved to condition subsequent generations",
+      "published": "2026-02-16T14:25:31Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY",
+        "cs.HC"
+      ]
+    },
+    {
+      "title": "Unlocking Reasoning Capability on Machine Translation in Large Language Models",
+      "authors": [
+        "Sara Rajaee",
+        "Sebastian Vincent",
+        "Alexandre Berard",
+        "Marzieh Fadaee",
+        "Kelly Marchisio"
+      ],
+      "summary": "Reasoning-oriented large language models (RLMs) achieve strong gains on tasks such as mathematics and coding by generating explicit intermediate reasoning. However, their impact on machine translation (MT) remains underexplored. We systematically evaluate several open- and closed-weights RLMs on the WMT24++ benchmark and find that enabling explicit reasoning consistently degrades translation quality across languages and models. Analysis reveals that MT reasoning traces are highly linear, lacking",
+      "published": "2026-02-16T14:05:59Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Universal Algorithm-Implicit Learning",
+      "authors": [
+        "Stefano Woerner",
+        "Seong Joon Oh",
+        "Christian F. Baumgartner"
+      ],
+      "summary": "Current meta-learning methods are constrained to narrow task distributions with fixed feature and label spaces, limiting applicability. Moreover, the current meta-learning literature uses key terms like \"universal\" and \"general-purpose\" inconsistently and lacks precise definitions, hindering comparability. We introduce a theoretical framework for meta-learning which formally defines practical universality and introduces a distinction between algorithm-explicit and algorithm-implicit learning, pr",
+      "published": "2026-02-16T14:05:07Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Residual Connections and the Causal Shift: Uncovering a Structural Misalignment in Transformers",
+      "authors": [
+        "Jonathan Lys",
+        "Vincent Gripon",
+        "Bastien Pasdeloup",
+        "Lukas Mauch",
+        "Fabien Cardinaux"
+      ],
+      "summary": "Large Language Models (LLMs) are trained with next-token prediction, implemented in autoregressive Transformers via causal masking for parallelism. This creates a subtle misalignment: residual connections tie activations to the current token, while supervision targets the next token, potentially propagating mismatched information if the current token is not the most informative for prediction. In this work, we empirically localize this input-output alignment shift in pretrained LLMs, using decod",
+      "published": "2026-02-16T14:04:42Z",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Inner Loop Inference for Pretrained Transformers: Unlocking Latent Capabilities Without Training",
+      "authors": [
+        "Jonathan Lys",
+        "Vincent Gripon",
+        "Bastien Pasdeloup",
+        "Lukas Mauch",
+        "Fabien Cardinaux"
+      ],
+      "summary": "Deep Learning architectures, and in particular Transformers, are conventionally viewed as a composition of layers. These layers are actually often obtained as the sum of two contributions: a residual path that copies the input and the output of a Transformer block. As a consequence, the inner representations (i.e. the input of these blocks) can be interpreted as iterative refinement of a propagated latent representation. Under this lens, many works suggest that the inner space is shared across l",
+      "published": "2026-02-16T14:04:24Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Solving Inverse Parametrized Problems via Finite Elements and Extreme Learning Networks",
+      "authors": [
+        "Erik Burman",
+        "Mats G. Larson",
+        "Karl Larsson",
+        "Jonatan Vallin"
+      ],
+      "summary": "We develop an interpolation-based reduced-order modeling framework for parameter-dependent partial differential equations arising in control, inverse problems, and uncertainty quantification. The solution is discretized in the physical domain using finite element methods, while the dependence on a finite-dimensional parameter is approximated separately. We establish existence, uniqueness, and regularity of the parametric solution and derive rigorous error estimates that explicitly quantify the i",
+      "published": "2026-02-16T14:01:50Z",
+      "categories": [
+        "math.NA",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Cognitive networks reconstruct mindsets about STEM subjects and educational contexts in almost 1000 high-schoolers, University students and LLM-based digital twins",
+      "authors": [
+        "Francesco Gariboldi",
+        "Emma Franchino",
+        "Edith Haim",
+        "Gianluca Lattanzi",
+        "Alessandro Grecucci"
+      ],
+      "summary": "Attitudes toward STEM develop from the interaction of conceptual knowledge, educational experiences, and affect. Here we use cognitive network science to reconstruct group mindsets as behavioural forma mentis networks (BFMNs). In this case, nodes are cue words and free associations, edges are empirical associative links, and each concept is annotated with perceived valence. We analyse BFMNs from N = 994 observations spanning high school students, university students, and early-career STEM expert",
+      "published": "2026-02-16T13:49:21Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Rethinking the Role of LLMs in Time Series Forecasting",
+      "authors": [
+        "Xin Qiu",
+        "Junlong Tong",
+        "Yirong Sun",
+        "Yunpu Ma",
+        "Wei Zhang"
+      ],
+      "summary": "Large language models (LLMs) have been introduced to time series forecasting (TSF) to incorporate contextual knowledge beyond numerical signals. However, existing studies question whether LLMs provide genuine benefits, often reporting comparable performance without LLMs. We show that such conclusions stem from limited evaluation settings and do not hold at scale. We conduct a large-scale study of LLM-based TSF (LLM4TSF) across 8 billion observations, 17 forecasting scenarios, 4 horizons, multipl",
+      "published": "2026-02-16T13:39:09Z",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "LLMStructBench: Benchmarking Large Language Model Structured Data Extraction",
+      "authors": [
+        "Sönke Tenckhoff",
+        "Mario Koddenbrock",
+        "Erik Rodner"
+      ],
+      "summary": "We present LLMStructBench, a novel benchmark for evaluating Large Language Models (LLMs) on extracting structured data and generating valid JavaScript Object Notation (JSON) outputs from natural-language text. Our open dataset comprises diverse, manually verified parsing scenarios of varying complexity and enables systematic testing across 22 models and five prompting strategies. We further introduce complementary performance metrics that capture both token-level accuracy and document-level vali",
+      "published": "2026-02-16T13:37:58Z",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "AI Arms and Influence: Frontier Models Exhibit Sophisticated Reasoning in Simulated Nuclear Crises",
+      "authors": [
+        "Kenneth Payne"
+      ],
+      "summary": "Today's leading AI models engage in sophisticated behaviour when placed in strategic competition. They spontaneously attempt deception, signaling intentions they do not intend to follow; they demonstrate rich theory of mind, reasoning about adversary beliefs and anticipating their actions; and they exhibit credible metacognitive self-awareness, assessing their own strategic abilities before deciding how to act. Here we present findings from a crisis simulation in which three frontier large langu",
+      "published": "2026-02-16T13:35:01Z",
+      "categories": [
+        "cs.AI",
+        "cs.CY",
+        "cs.GT"
+      ]
+    },
+    {
+      "title": "Parameter-Minimal Neural DE Solvers via Horner Polynomials",
+      "authors": [
+        "T. Matulić",
+        "D. Seršić"
+      ],
+      "summary": "We propose a parameter-minimal neural architecture for solving differential equations by restricting the hypothesis class to Horner-factorized polynomials, yielding an implicit, differentiable trial solution with only a small set of learnable coefficients. Initial conditions are enforced exactly by construction by fixing the low-order polynomial degrees of freedom, so training focuses solely on matching the differential-equation residual at collocation points. To reduce approximation error witho",
+      "published": "2026-02-16T13:29:38Z",
+      "categories": [
+        "cs.LG",
+        "eess.SP"
+      ]
+    },
+    {
+      "title": "The Signal Horizon: Local Blindness and the Contraction of Pauli-Weight Spectra in Noisy Quantum Encodings",
+      "authors": [
+        "Ait Haddou Marwan"
+      ],
+      "summary": "The performance of quantum classifiers is typically analyzed through global state distinguishability or the trainability of variational models. This study investigates how much class information remains accessible under locality-constrained measurements in the presence of noise. The authors formulate binary quantum classification as constrained quantum state discrimination and introduce a locality-restricted distinguishability measure quantifying the maximum bias achievable by observables acting",
+      "published": "2026-02-16T13:25:21Z",
+      "categories": [
+        "quant-ph",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Scale redundancy and soft gauge fixing in positively homogeneous neural networks",
+      "authors": [
+        "Rodrigo Carmo Terin"
+      ],
+      "summary": "Neural networks with positively homogeneous activations exhibit an exact continuous reparametrization symmetry: neuron-wise rescalings generate parameter-space orbits along which the input--output function is invariant. We interpret this symmetry as a gauge redundancy and introduce gauge-adapted coordinates that separate invariant and scale-imbalance directions. Inspired by gauge fixing in field theory, we introduce a soft orbit-selection (norm-balancing) functional acting only on redundant scal",
+      "published": "2026-02-16T13:21:49Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "D2-LoRA: A Synergistic Approach to Differential and Directional Low-Rank Adaptation",
+      "authors": [
+        "Nozomu Fujisawa",
+        "Masaaki Kondo"
+      ],
+      "summary": "We systematically investigate the parameter-efficient fine-tuning design space under practical data and compute constraints, and propose D2-LoRA. D2-LoRA achieves 76.4 percent average accuracy across eight question answering and reading comprehension benchmarks using only 5k training samples per task and two epochs, while preserving algebraic mergeability at inference with near-exact numerical equivalence. The method combines signed low-rank residual updates with additive and subtractive compone",
+      "published": "2026-02-16T13:19:42Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "ManeuverNet: A Soft Actor-Critic Framework for Precise Maneuvering of Double-Ackermann-Steering Robots with Optimized Reward Functions",
+      "authors": [
+        "Kohio Deflesselle",
+        "Mélodie Daniel",
+        "Aly Magassouba",
+        "Miguel Aranda",
+        "Olivier Ly"
+      ],
+      "summary": "Autonomous control of double-Ackermann-steering robots is essential in agricultural applications, where robots must execute precise and complex maneuvers within a limited space. Classical methods, such as the Timed Elastic Band (TEB) planner, can address this problem, but they rely on parameter tuning, making them highly sensitive to changes in robot configuration or environment and impractical to deploy without constant recalibration. At the same time, end-to-end deep reinforcement learning (DR",
+      "published": "2026-02-16T13:19:04Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "WebWorld: A Large-Scale World Model for Web Agent Training",
+      "authors": [
+        "Zikai Xiao",
+        "Jianhong Tu",
+        "Chuhang Zou",
+        "Yuxin Zuo",
+        "Zhi Li"
+      ],
+      "summary": "Web agents require massive trajectories to generalize, yet real-world training is constrained by network latency, rate limits, and safety risks. We introduce \\textbf{WebWorld} series, the first open-web simulator trained at scale. While existing simulators are restricted to closed environments with thousands of trajectories, WebWorld leverages a scalable data pipeline to train on 1M+ open-web interactions, supporting reasoning, multi-format data, and long-horizon simulations of 30+ steps. For in",
+      "published": "2026-02-16T13:06:49Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Orcheo: A Modular Full-Stack Platform for Conversational Search",
+      "authors": [
+        "Shaojie Jiang",
+        "Svitlana Vakulenko",
+        "Maarten de Rijke"
+      ],
+      "summary": "Conversational search (CS) requires a complex software engineering pipeline that integrates query reformulation, ranking, and response generation. CS researchers currently face two barriers: the lack of a unified framework for efficiently sharing contributions with the community, and the difficulty of deploying end-to-end prototypes needed for user evaluation. We introduce Orcheo, an open-source platform designed to bridge this gap. Orcheo offers three key advantages: (i) A modular architecture ",
+      "published": "2026-02-16T12:56:57Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Unbiased Approximate Vector-Jacobian Products for Efficient Backpropagation",
+      "authors": [
+        "Killian Bakong",
+        "Laurent Massoulié",
+        "Edouard Oyallon",
+        "Kevin Scaman"
+      ],
+      "summary": "In this work we introduce methods to reduce the computational and memory costs of training deep neural networks. Our approach consists in replacing exact vector-jacobian products by randomized, unbiased approximations thereof during backpropagation. We provide a theoretical analysis of the trade-off between the number of epochs needed to achieve a target precision and the cost reduction for each epoch. We then identify specific unbiased estimates of vector-jacobian products for which we establis",
+      "published": "2026-02-16T12:40:59Z",
+      "categories": [
+        "cs.LG",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Qute: Towards Quantum-Native Database",
+      "authors": [
+        "Muzhi Chen",
+        "Xuanhe Zhou",
+        "Wei Zhou",
+        "Bangrui Xu",
+        "Surui Tang"
+      ],
+      "summary": "This paper envisions a quantum database (Qute) that treats quantum computation as a first-class execution option. Unlike prior simulation-based methods that either run quantum algorithms on classical machines or adapt existing databases for quantum simulation, Qute instead (i) compiles an extended form of SQL into gate-efficient quantum circuits, (ii) employs a hybrid optimizer to dynamically select between quantum and classical execution plans, (iii) introduces selective quantum indexing, and (",
+      "published": "2026-02-16T12:39:46Z",
+      "categories": [
+        "cs.DB",
+        "cs.AI",
+        "cs.AR"
+      ]
+    },
+    {
+      "title": "Evolutionary System Prompt Learning can Facilitate Reinforcement Learning for LLMs",
+      "authors": [
+        "Lunjun Zhang",
+        "Ryan Chen",
+        "Bradly C. Stadie"
+      ],
+      "summary": "Building agentic systems that can autonomously self-improve from experience is a longstanding goal of AI. Large language models (LLMs) today primarily self-improve via two mechanisms: self-reflection for context updates, and reinforcement learning (RL) for weight updates. In this work, we propose Evolutionary System Prompt Learning (E-SPL), a method for jointly improving model contexts and model weights. In each RL iteration, E-SPL selects multiple system prompts and runs rollouts with each in p",
+      "published": "2026-02-16T12:34:27Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "A Critical Look at Targeted Instruction Selection: Disentangling What Matters (and What Doesn't)",
+      "authors": [
+        "Nihal V. Nayak",
+        "Paula Rodriguez-Diaz",
+        "Neha Hulkund",
+        "Sara Beery",
+        "David Alvarez-Melis"
+      ],
+      "summary": "Instruction fine-tuning of large language models (LLMs) often involves selecting a subset of instruction training data from a large candidate pool, using a small query set from the target task. Despite growing interest, the literature on targeted instruction selection remains fragmented and opaque: methods vary widely in selection budgets, often omit zero-shot baselines, and frequently entangle the contributions of key components. As a result, practitioners lack actionable guidance on selecting ",
+      "published": "2026-02-16T12:33:05Z",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Removing Planner Bias in Goal Recognition Through Multi-Plan Dataset Generation",
+      "authors": [
+        "Mustafa F. Abdelwahed",
+        "Felipe Meneguzzi Kin Max Piamolini Gusmao",
+        "Joan Espasa"
+      ],
+      "summary": "Autonomous agents require some form of goal and plan recognition to interact in multiagent settings. Unfortunately, all existing goal recognition datasets suffer from a systematical bias induced by the planning systems that generated them, namely heuristic-based forward search. This means that existing datasets lack enough challenge for more realistic scenarios (e.g., agents using different planners), which impacts the evaluation of goal recognisers with respect to using different planners for t",
+      "published": "2026-02-16T12:25:35Z",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Exposing the Systematic Vulnerability of Open-Weight Models to Prefill Attacks",
+      "authors": [
+        "Lukas Struppek",
+        "Adam Gleave",
+        "Kellin Pelrine"
+      ],
+      "summary": "As the capabilities of large language models continue to advance, so does their potential for misuse. While closed-source models typically rely on external defenses, open-weight models must primarily depend on internal safeguards to mitigate harmful behavior. Prior red-teaming research has largely focused on input-based jailbreaking and parameter-level manipulations. However, open-weight models also natively support prefilling, which allows an attacker to predefine initial response tokens before",
+      "published": "2026-02-16T12:24:21Z",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "SynthSAEBench: Evaluating Sparse Autoencoders on Scalable Realistic Synthetic Data",
+      "authors": [
+        "David Chanin",
+        "Adrià Garriga-Alonso"
+      ],
+      "summary": "Improving Sparse Autoencoders (SAEs) requires benchmarks that can precisely validate architectural innovations. However, current SAE benchmarks on LLMs are often too noisy to differentiate architectural improvements, and current synthetic data experiments are too small-scale and unrealistic to provide meaningful comparisons. We introduce SynthSAEBench, a toolkit for generating large-scale synthetic data with realistic feature characteristics including correlation, hierarchy, and superposition, a",
+      "published": "2026-02-16T12:22:00Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    }
+  ],
+  "totalResults": 399493,
+  "fetchedAt": "2026-02-17T15:27:25.377Z"
+}

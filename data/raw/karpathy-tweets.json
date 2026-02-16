@@ -1,0 +1,30 @@
+{
+  "tweets": [
+    {
+      "text": "I think it must be a very interesting time to be in programming languages and formal methods because LLMs change the whole constraints landscape of software completely. Hints of this can already be seen, e.g. in the rising momentum behind porting C to Rust or the growing interest in upgrading legacy code bases in COBOL or etc. In particular, LLMs are *especially* good at translation compared to de-novo generation because 1) the original code base acts as a kind of highly detailed prompt, and 2) as a reference to write concrete tests with respect to.",
+      "link": "https://x.com/karpathy/status/2023476423055601903",
+      "date": "2026-02-16"
+    },
+    {
+      "text": "New art project. Train and inference GPT in 243 lines of pure, dependency-free Python. This is the *full* algorithmic content of what is needed. Everything else is just for efficiency. I cannot simplify this any further.",
+      "link": "https://x.com/karpathy/status/2021694437152157847",
+      "date": "2026-02-11"
+    },
+    {
+      "text": "A lot of people quote tweeted this as 1 year anniversary of vibe coding. Some retrospective - I've had a Twitter account for 17 years now (omg) and I still can't predict my tweet engagement basically at all. This was a shower of thoughts throwaway tweet that I just fired off. It minted a fitting name at the right moment for something that a lot of people were feeling at the same time. Vibe coding is now mentioned on my Wikipedia as a major memetic 'contribution,' and even its article is longer.",
+      "link": "https://x.com/karpathy/status/2019137879310836075",
+      "date": "2026-02-04"
+    },
+    {
+      "text": "I've never felt this much behind as a programmer. The profession is being dramatically refactored as the bits contributed by the programmer are increasingly sparse and between. I have a sense that I could be 10X more powerful if I just properly string together what has become available. LLM agent capabilities (Claude & Codex especially) have crossed some kind of threshold of coherence around December 2025 and caused a phase shift in software engineering.",
+      "link": "https://x.com/karpathy/status/2004607146781278521",
+      "date": "2025-12-26"
+    },
+    {
+      "text": "I'm being accused of overhyping the [site everyone heard too much about today already]. People's reactions varied very widely, from 'how is this interesting at all' all the way to 'it's so over'. To add a few words beyond just memes in jest - obviously when you take a look at it sure maybe I am 'overhyping' what you see today, but I am not overhyping large networks of autonomous LLM agents in principle, that I'm pretty sure.",
+      "link": "https://x.com/karpathy/status/2017442712388309406",
+      "date": "2026-01-31"
+    }
+  ],
+  "fetchedAt": "2026-02-17T20:55:00Z"
+}

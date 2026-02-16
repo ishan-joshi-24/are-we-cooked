@@ -1,0 +1,68 @@
+{
+  "models": [
+    {
+      "provider": "OpenAI",
+      "model": "o3",
+      "inputCostPer1M": 2.00,
+      "outputCostPer1M": 8.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "o4-mini",
+      "inputCostPer1M": 1.10,
+      "outputCostPer1M": 4.40,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "inputCostPer1M": 2.00,
+      "outputCostPer1M": 8.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "claude-opus-4-6",
+      "inputCostPer1M": 5.00,
+      "outputCostPer1M": 25.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5-20250929",
+      "inputCostPer1M": 3.00,
+      "outputCostPer1M": 15.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "claude-haiku-4-5-20250929",
+      "inputCostPer1M": 1.00,
+      "outputCostPer1M": 5.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-3-pro-preview",
+      "inputCostPer1M": 2.00,
+      "outputCostPer1M": 12.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-3-flash-preview",
+      "inputCostPer1M": 0.50,
+      "outputCostPer1M": 3.00,
+      "dateChecked": "2026-02-17"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-2.0-flash",
+      "inputCostPer1M": 0.10,
+      "outputCostPer1M": 0.40,
+      "dateChecked": "2026-02-17"
+    }
+  ],
+  "fetchedAt": "2026-02-17T20:55:00Z"
+}

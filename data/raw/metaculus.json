@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "id": 3479,
+      "title": "When will the first weakly general AI system be devised, tested, and publicly announced?",
+      "communityMedian": "2118-06-08",
+      "forecasterCount": 1703,
+      "recentMovement": "N/A",
+      "url": "https://www.metaculus.com/questions/3479/"
+    },
+    {
+      "id": 5121,
+      "title": "When will the first general AI system be devised, tested, and publicly announced?",
+      "communityMedian": "2033-07-07",
+      "forecasterCount": 1825,
+      "recentMovement": "N/A",
+      "url": "https://www.metaculus.com/questions/5121/"
+    },
+    {
+      "id": 384,
+      "title": "Will there be Human-machine intelligence parity before 2040?",
+      "communityMedian": "96% yes",
+      "forecasterCount": 2954,
+      "recentMovement": "N/A",
+      "url": "https://www.metaculus.com/questions/384/"
+    }
+  ],
+  "fetchedAt": "2026-02-18T15:44:41.917Z"
+}

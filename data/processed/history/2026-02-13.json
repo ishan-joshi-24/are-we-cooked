@@ -1,0 +1,129 @@
+{
+  "date": "2026-02-13",
+  "generatedAt": "2026-02-13T08:07:08.888Z",
+  "overall": {
+    "score": 63,
+    "previousScore": 62,
+    "change": 1,
+    "threatLevel": "CRISPY",
+    "headline": "Research flood continues with 50+ papers daily; test-time scaling and multimodal reasoning dominate new releases"
+  },
+  "subIndices": [
+    {
+      "name": "Capability Cooked",
+      "slug": "capability",
+      "score": 72,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "Major model releases continue with GLM-5, Step-3.5-Flash, and Qwen3-Coder-Next all gaining significant traction. Test-time scaling emerges as dominant theme across multiple papers, with frameworks showing verification can outperform policy learning. Research indicates GPT-4o still lacks core Theory of Mind features despite benchmark success.",
+      "keySignals": [
+        "GLM-5 released with 880 likes and 13.8K downloads in 2 days",
+        "Multiple test-time scaling papers show compute allocation beats uniform sampling",
+        "Step-3.5-Flash achieves high adoption with 593 likes and 268K downloads",
+        "Research reveals LLMs lack coherent causal models of mental states"
+      ],
+      "previousScore": 71
+    },
+    {
+      "name": "Jobs Cooked",
+      "slug": "jobs",
+      "score": 55,
+      "change": 1,
+      "threatLevel": "TOASTY",
+      "reasoning": "AI coding agents are now actively contributing to open-source mobile development with 2,901 AI-authored PRs analyzed across 193 repositories. Agentic frameworks for web automation and tool use are maturing rapidly with reinforcement learning integration. Speech models achieving 44% error rates on critical tasks suggest automation still requires human oversight for high-stakes applications.",
+      "keySignals": [
+        "First empirical study shows AI agents contributing to Android/iOS open-source projects",
+        "CM2 framework enables multi-turn agentic tool use with RL-based rewards",
+        "Speech recognition fails on 44% of U.S. street names despite low benchmark WER",
+        "Knowledge distillation enables efficient deployment of smaller task-specific models"
+      ],
+      "previousScore": 54
+    },
+    {
+      "name": "Investment Cooked",
+      "slug": "investment",
+      "score": 69,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "Enterprise-focused models dominate HuggingFace trending with multiple FP8/quantized versions optimizing for deployment. NVIDIA's participation in model quantization (Kimi-K2.5-NVFP4) signals chip-maker investment in efficient inference. 500K+ models now on HuggingFace indicates sustained ecosystem growth and compute allocation.",
+      "keySignals": [
+        "HuggingFace reaches 500,000 total models milestone",
+        "Multiple enterprises releasing FP8 and quantized versions for production",
+        "NVIDIA actively optimizing third-party models with custom quantization",
+        "Specialized small models (1B-7B) gaining traction for edge deployment"
+      ],
+      "previousScore": 68
+    },
+    {
+      "name": "Content Cooked",
+      "slug": "content",
+      "score": 59,
+      "change": 1,
+      "threatLevel": "TOASTY",
+      "reasoning": "Over 50 new research papers released in one day covering everything from video generation to music understanding. Multimodal generation tools advancing with unified architectures like UniT for chain-of-thought reasoning. ExtractBench introduces enterprise-scale PDF-to-JSON extraction evaluation, signaling mature document automation.",
+      "keySignals": [
+        "50+ ArXiv papers published on Feb 12 spanning diverse AI applications",
+        "MonarchRT enables real-time video generation with efficient attention",
+        "DeepGen 1.0 offers lightweight 5B unified multimodal generation model",
+        "Music Flamingo demonstrates audio-text-to-text reasoning for music understanding"
+      ],
+      "previousScore": 58
+    }
+  ],
+  "dailySummary": {
+    "date": "2026-02-13",
+    "narrative": "## Field Report — February 13, 2026\n\nThe kitchen is running at **full capacity** today, with research labs churning out papers faster than we can catalog them. We counted **over 50 new ArXiv papers** just from yesterday, covering everything from test-time scaling to municipal meeting minutes analysis. The dominant theme? **Making models smarter at inference time** rather than just building bigger ones. Multiple papers demonstrate that how you allocate compute during testing matters more than uniform sampling—a paradigm shift that could extend model capabilities without retraining.\n\nOn the model release front, **GLM-5** dropped with immediate adoption (880 likes, 13.8K downloads in 48 hours), while **Step-3.5-Flash** and **Qwen3-Coder-Next** continue their strong momentum. What's notable isn't just the raw capability but the **ecosystem optimization**: we're seeing FP8 versions, GGUF quantizations, and NVIDIA-optimized variants within days of base model releases. This rapid productionization cycle suggests enterprises are no longer waiting—they're deploying these models into real workflows immediately.\n\nThe **jobs picture** shows increasing sophistication in AI agent capabilities. First empirical study of AI coding agents in open-source mobile development reveals they're already contributing thousands of pull requests across Android and iOS projects. Meanwhile, speech recognition research exposed a concerning gap: models achieve low word error rates on benchmarks but **fail on 44% of U.S. street names**—a reminder that high-stakes applications still require human oversight despite impressive demo performance.\n\nContent generation tools are entering the **\"unified multimodal\" era** with models like UniT handling both understanding and generation in chain-of-thought workflows. DeepGen 1.0 claims competitive performance at just 5B parameters versus 10B+ competitors, suggesting we're finding efficiency gains through architecture rather than pure scale. MonarchRT's real-time video generation with efficient attention patterns shows the field is solving the quadratic bottleneck that plagued earlier transformer approaches.\n\nThe research community is also getting **uncomfortably honest** about current limitations. A Stanford/Yale study found GPT-4o **lacks core Theory of Mind features** despite benchmark success, revealing models don't actually maintain coherent causal models of mental states. Another paper showed that 88% of attention operations in GPT-2 retrieve information already predictable from hidden states—suggesting massive room for efficiency improvements through \"learning to forget\" mechanisms.",
+    "topSignals": [
+      "Test-time scaling papers show verification outperforms policy learning for complex tasks",
+      "GLM-5 achieves rapid adoption with 13.8K downloads in first 2 days",
+      "AI coding agents now contributing to open-source mobile development at scale",
+      "Speech models fail 44% of street name transcriptions despite low benchmark WER",
+      "Research exposes GPT-4o lacks coherent Theory of Mind representations"
+    ],
+    "outlook": "Watch for enterprise adoption metrics on these newly-released models—the rapid quantization and optimization cycle suggests production deployments happening within weeks rather than months. The test-time scaling paradigm could trigger another capability jump if it proves generalizable across domains. Keep an eye on whether the Theory of Mind limitations translate into real-world failures in customer service or social applications."
+  },
+  "dataSources": [
+    {
+      "name": "Polymarket",
+      "slug": "polymarket",
+      "lastUpdated": "2026-02-13T08:06:25.243Z",
+      "status": "fresh",
+      "itemCount": 30
+    },
+    {
+      "name": "HuggingFace",
+      "slug": "huggingface",
+      "lastUpdated": "2026-02-13T08:06:24.735Z",
+      "status": "fresh",
+      "itemCount": 50
+    },
+    {
+      "name": "GitHub Trending",
+      "slug": "github-trending",
+      "lastUpdated": "2026-02-13T08:07:08.888Z",
+      "status": "error",
+      "itemCount": 0
+    },
+    {
+      "name": "ArXiv",
+      "slug": "arxiv",
+      "lastUpdated": "2026-02-13T08:06:25.214Z",
+      "status": "fresh",
+      "itemCount": 100
+    },
+    {
+      "name": "News RSS",
+      "slug": "news-rss",
+      "lastUpdated": "2026-02-13T08:06:25.738Z",
+      "status": "fresh",
+      "itemCount": 35
+    },
+    {
+      "name": "Benchmarks",
+      "slug": "benchmarks",
+      "lastUpdated": "2026-02-13T08:06:24.747Z",
+      "status": "fresh",
+      "itemCount": 6
+    }
+  ]
+}

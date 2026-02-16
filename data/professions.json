@@ -1,0 +1,537 @@
+{
+  "date": "2026-02-18",
+  "generatedAt": "2026-02-18T15:47:13.667Z",
+  "summary": "The Chinese model release wave with enterprise deployment features and multi-agent systems like MAC-AMP demonstrate accelerating AI integration into production environments. Medical imaging advances (CT-Bench) and efficiency gains (12% FLOPs improvement) signal both expanding AI domains and faster deployment cycles. High-risk professions remain stable while evidence mounts of enterprise-ready automation tools.",
+  "professions": [
+    {
+      "name": "Junior Software Developer",
+      "category": "Software & Tech",
+      "riskScore": 87,
+      "previousRiskScore": 86,
+      "trend": "rising",
+      "reasoning": "10+ enterprise-ready Chinese models with deployment features increase the accessibility of code generation tools. The rapid release cadence suggests production-grade coding assistance is becoming commoditized.",
+      "aiCapabilities": "Code generation, debugging, documentation, test writing, API integration",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Senior Software Engineer",
+      "category": "Software & Tech",
+      "riskScore": 51,
+      "previousRiskScore": 50,
+      "trend": "rising",
+      "reasoning": "Enterprise deployment features in new models suggest more sophisticated architectural and integration capabilities. However, system design and strategic technical decisions remain human-dominated.",
+      "aiCapabilities": "Architecture suggestions, code review, optimization, complex debugging",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "DevOps / SRE",
+      "category": "Software & Tech",
+      "riskScore": 54,
+      "previousRiskScore": 53,
+      "trend": "rising",
+      "reasoning": "Multi-agent systems and enterprise deployment focus suggest AI is handling more infrastructure automation and monitoring tasks. Incident response remains complex.",
+      "aiCapabilities": "Log analysis, automated remediation, configuration management, monitoring",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "QA / Test Engineer",
+      "category": "Software & Tech",
+      "riskScore": 82,
+      "previousRiskScore": 81,
+      "trend": "rising",
+      "reasoning": "Code generation models now include enterprise deployment features that inherently include testing capabilities. Test case generation and execution increasingly automated.",
+      "aiCapabilities": "Test generation, regression testing, bug detection, test automation",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Data Scientist",
+      "category": "Software & Tech",
+      "riskScore": 64,
+      "previousRiskScore": 62,
+      "trend": "rising",
+      "reasoning": "60+ papers including quantum computing and protein design show AI systems are increasingly conducting their own research and experiments. MAC-AMP's autonomous multi-language data scouting demonstrates automation of research tasks.",
+      "aiCapabilities": "Data analysis, model training, feature engineering, visualization, research",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Product Manager",
+      "category": "Software & Tech",
+      "riskScore": 36,
+      "previousRiskScore": 35,
+      "trend": "rising",
+      "reasoning": "Enterprise deployment features suggest AI can handle more product specification and requirement documentation. Strategic vision and stakeholder management remain human.",
+      "aiCapabilities": "Requirements documentation, user story generation, roadmap analysis",
+      "timeHorizon": "3-5 years"
+    },
+    {
+      "name": "UI/UX Designer",
+      "category": "Software & Tech",
+      "riskScore": 57,
+      "previousRiskScore": 56,
+      "trend": "stable",
+      "reasoning": "No significant new design-specific capabilities announced today. Previous generative design capabilities remain the primary threat vector.",
+      "aiCapabilities": "Wireframing, prototyping, design system generation, layout optimization",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Technical Writer",
+      "category": "Software & Tech",
+      "riskScore": 78,
+      "previousRiskScore": 77,
+      "trend": "rising",
+      "reasoning": "Enterprise deployment models with documentation capabilities make automated technical writing more production-ready. Code-to-docs pipelines increasingly viable.",
+      "aiCapabilities": "Documentation generation, API docs, user guides, technical editing",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Graphic Designer",
+      "category": "Creative & Media",
+      "riskScore": 71,
+      "previousRiskScore": 70,
+      "trend": "rising",
+      "reasoning": "Discrete diffusion training efficiency gains (12% FLOPs) make image generation faster and cheaper. Enterprise deployment readiness suggests more business adoption.",
+      "aiCapabilities": "Image generation, layout design, asset creation, style transfer",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Copywriter",
+      "category": "Creative & Media",
+      "riskScore": 79,
+      "previousRiskScore": 78,
+      "trend": "rising",
+      "reasoning": "10+ Chinese enterprise models with multilingual capabilities increase competition and accessibility of production-grade copy generation globally.",
+      "aiCapabilities": "Content generation, ad copy, SEO writing, editing, localization",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Journalist",
+      "category": "Creative & Media",
+      "riskScore": 62,
+      "previousRiskScore": 61,
+      "trend": "stable",
+      "reasoning": "Content generation capabilities remain similar to previous period. Investigative work and source relationships still require human judgment.",
+      "aiCapabilities": "Article drafting, research, summarization, fact-checking assistance",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Video Editor",
+      "category": "Creative & Media",
+      "riskScore": 58,
+      "previousRiskScore": 57,
+      "trend": "stable",
+      "reasoning": "No major video-specific breakthroughs announced today. Existing tools continue gradual improvement trajectory.",
+      "aiCapabilities": "Automated cutting, transitions, color grading, audio sync",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Photographer",
+      "category": "Creative & Media",
+      "riskScore": 59,
+      "previousRiskScore": 58,
+      "trend": "stable",
+      "reasoning": "Discrete diffusion efficiency gains make synthetic photography more economical but physical event coverage remains human domain.",
+      "aiCapabilities": "Image generation, editing, enhancement, style application",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Music Producer",
+      "category": "Creative & Media",
+      "riskScore": 49,
+      "previousRiskScore": 48,
+      "trend": "stable",
+      "reasoning": "No audio-specific advances today. Creative direction and artist collaboration remain primarily human skills.",
+      "aiCapabilities": "Beat generation, mixing, mastering, sample creation",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Voice Actor",
+      "category": "Creative & Media",
+      "riskScore": 64,
+      "previousRiskScore": 63,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment features suggest voice synthesis becoming more business-ready, but no new voice-specific breakthroughs today.",
+      "aiCapabilities": "Voice synthesis, dubbing, narration, character voices",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Translator / Interpreter",
+      "category": "Creative & Media",
+      "riskScore": 76,
+      "previousRiskScore": 75,
+      "trend": "rising",
+      "reasoning": "MAC-AMP's multi-language autonomous capabilities and wave of Chinese multilingual models demonstrate translation becoming embedded in broader AI systems.",
+      "aiCapabilities": "Text translation, real-time interpretation, localization, cultural adaptation",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Financial Analyst",
+      "category": "Finance & Business",
+      "riskScore": 67,
+      "previousRiskScore": 66,
+      "trend": "rising",
+      "reasoning": "Multi-agent systems and enterprise deployment suggest more sophisticated financial modeling and analysis capabilities becoming production-ready.",
+      "aiCapabilities": "Financial modeling, report generation, trend analysis, forecasting",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Accountant",
+      "category": "Finance & Business",
+      "riskScore": 64,
+      "previousRiskScore": 63,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment features enable better integration of accounting automation, but regulatory compliance requires human oversight.",
+      "aiCapabilities": "Bookkeeping, tax preparation, reconciliation, reporting",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Management Consultant",
+      "category": "Finance & Business",
+      "riskScore": 47,
+      "previousRiskScore": 46,
+      "trend": "stable",
+      "reasoning": "Multi-agent systems could handle more analytical work, but client relationships and strategic recommendations remain human-centric.",
+      "aiCapabilities": "Data analysis, presentation generation, benchmarking, process optimization",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Insurance Underwriter",
+      "category": "Finance & Business",
+      "riskScore": 74,
+      "previousRiskScore": 73,
+      "trend": "stable",
+      "reasoning": "Risk assessment algorithms continue to improve but no specific underwriting breakthroughs today. Human judgment still required for complex cases.",
+      "aiCapabilities": "Risk assessment, policy evaluation, pricing optimization, claims prediction",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Bank Teller",
+      "category": "Finance & Business",
+      "riskScore": 83,
+      "previousRiskScore": 82,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment readiness of conversational AI continues to pressure routine transaction roles. Physical presence still required for some services.",
+      "aiCapabilities": "Transaction processing, customer service, account management",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Actuary",
+      "category": "Finance & Business",
+      "riskScore": 55,
+      "previousRiskScore": 54,
+      "trend": "stable",
+      "reasoning": "Advanced modeling capabilities present but actuarial judgment and regulatory responsibilities remain complex and human-led.",
+      "aiCapabilities": "Statistical modeling, risk calculation, scenario analysis, report generation",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Radiologist",
+      "category": "Healthcare",
+      "riskScore": 52,
+      "previousRiskScore": 50,
+      "trend": "rising",
+      "reasoning": "CT-Bench specifically demonstrates AI advancing in medical imaging interpretation. This directly targets radiological diagnosis, though human verification remains standard.",
+      "aiCapabilities": "Image analysis, anomaly detection, diagnostic assistance, report generation",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Primary Care Physician",
+      "category": "Healthcare",
+      "riskScore": 24,
+      "previousRiskScore": 23,
+      "trend": "stable",
+      "reasoning": "Medical AI advances but patient relationship, physical examination, and treatment decisions remain human-centered. Liability and trust factors constrain automation.",
+      "aiCapabilities": "Diagnostic assistance, treatment recommendations, medical research",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "Nurse",
+      "category": "Healthcare",
+      "riskScore": 16,
+      "previousRiskScore": 15,
+      "trend": "stable",
+      "reasoning": "Physical care, patient monitoring, and emotional support remain predominantly human activities with minimal automation threat.",
+      "aiCapabilities": "Documentation, scheduling, patient monitoring alerts",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "Medical Coder",
+      "category": "Healthcare",
+      "riskScore": 80,
+      "previousRiskScore": 79,
+      "trend": "stable",
+      "reasoning": "Medical imaging advances (CT-Bench) improve clinical documentation input quality, which feeds coding systems. Pattern recognition well-suited to AI.",
+      "aiCapabilities": "Code assignment, documentation review, billing optimization",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Pharmacist",
+      "category": "Healthcare",
+      "riskScore": 43,
+      "previousRiskScore": 42,
+      "trend": "stable",
+      "reasoning": "MAC-AMP's drug asset scouting shows AI advancing in pharmaceutical knowledge management, but patient consultation and clinical judgment remain valuable.",
+      "aiCapabilities": "Drug interaction checking, inventory management, dosage calculation",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Lawyer (Corporate)",
+      "category": "Legal",
+      "riskScore": 51,
+      "previousRiskScore": 50,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment capabilities suggest better legal document automation, but negotiation and strategic legal counsel remain human.",
+      "aiCapabilities": "Contract review, legal research, document drafting, due diligence",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Paralegal",
+      "category": "Legal",
+      "riskScore": 80,
+      "previousRiskScore": 79,
+      "trend": "stable",
+      "reasoning": "Document review and research tasks increasingly automated with enterprise-ready tools, but some coordination work remains.",
+      "aiCapabilities": "Legal research, document review, discovery, case summarization",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Contract Attorney",
+      "category": "Legal",
+      "riskScore": 76,
+      "previousRiskScore": 75,
+      "trend": "stable",
+      "reasoning": "Contract analysis and drafting increasingly automated but complex negotiations and bespoke agreements still require expertise.",
+      "aiCapabilities": "Contract analysis, clause generation, risk identification, comparison",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "K-12 Teacher",
+      "category": "Education",
+      "riskScore": 19,
+      "previousRiskScore": 18,
+      "trend": "stable",
+      "reasoning": "Classroom management, social-emotional learning, and in-person instruction remain fundamentally human. AI serves as supplementary tool.",
+      "aiCapabilities": "Lesson planning, grading assistance, personalized learning content",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "University Professor",
+      "category": "Education",
+      "riskScore": 32,
+      "previousRiskScore": 31,
+      "trend": "stable",
+      "reasoning": "60+ research papers show AI conducting research, potentially impacting academic productivity expectations. Teaching and mentorship remain human.",
+      "aiCapabilities": "Research assistance, lecture content, grading, paper review",
+      "timeHorizon": "3-5 years"
+    },
+    {
+      "name": "Corporate Trainer",
+      "category": "Education",
+      "riskScore": 65,
+      "previousRiskScore": 64,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment features make AI training systems more viable, but human facilitation and customization still valued.",
+      "aiCapabilities": "Training content creation, assessment, personalized learning paths",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "Research Scientist",
+      "category": "Science & Research",
+      "riskScore": 44,
+      "previousRiskScore": 42,
+      "trend": "rising",
+      "reasoning": "60+ ArXiv papers on quantum computing, protein design, and reasoning demonstrate AI systems increasingly conducting autonomous research. MAC-AMP shows multi-agent research capabilities.",
+      "aiCapabilities": "Hypothesis generation, experiment design, data analysis, literature review",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Lab Technician",
+      "category": "Science & Research",
+      "riskScore": 45,
+      "previousRiskScore": 44,
+      "trend": "stable",
+      "reasoning": "Physical lab work remains manual but data collection and analysis increasingly automated. Robotics integration progressing slowly.",
+      "aiCapabilities": "Data collection, quality control, protocol optimization, equipment monitoring",
+      "timeHorizon": "3-5 years"
+    },
+    {
+      "name": "Electrician",
+      "category": "Trades & Labor",
+      "riskScore": 12,
+      "previousRiskScore": 12,
+      "trend": "stable",
+      "reasoning": "Physical electrical work in varied environments remains beyond current AI robotics capabilities. Diagnostic tools may improve.",
+      "aiCapabilities": "Diagnostic assistance, code reference, circuit design",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "Plumber",
+      "category": "Trades & Labor",
+      "riskScore": 10,
+      "previousRiskScore": 10,
+      "trend": "stable",
+      "reasoning": "Physical work in unpredictable environments remains highly manual. No relevant automation signals today.",
+      "aiCapabilities": "Diagnostic assistance, parts identification",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "Construction Worker",
+      "category": "Trades & Labor",
+      "riskScore": 18,
+      "previousRiskScore": 18,
+      "trend": "stable",
+      "reasoning": "Physical construction work automation remains limited. No relevant signals in today's data.",
+      "aiCapabilities": "Project planning, safety monitoring, equipment operation",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "HVAC Technician",
+      "category": "Trades & Labor",
+      "riskScore": 14,
+      "previousRiskScore": 14,
+      "trend": "stable",
+      "reasoning": "Physical installation and repair work remains manual. Diagnostic AI tools may assist but not replace.",
+      "aiCapabilities": "Diagnostic assistance, maintenance scheduling, system optimization",
+      "timeHorizon": "5+ years"
+    },
+    {
+      "name": "Truck Driver",
+      "category": "Transportation",
+      "riskScore": 46,
+      "previousRiskScore": 45,
+      "trend": "stable",
+      "reasoning": "Autonomous vehicle progress continues but regulatory and safety requirements slow deployment. Long-haul routes most vulnerable.",
+      "aiCapabilities": "Route optimization, autonomous driving, load management",
+      "timeHorizon": "3-5 years"
+    },
+    {
+      "name": "Taxi / Rideshare Driver",
+      "category": "Transportation",
+      "riskScore": 53,
+      "previousRiskScore": 52,
+      "trend": "stable",
+      "reasoning": "Urban autonomous vehicles progressing but regulatory approval and edge cases remain challenging. Customer service aspect still valued.",
+      "aiCapabilities": "Autonomous driving, route optimization, demand prediction",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Delivery Driver",
+      "category": "Transportation",
+      "riskScore": 49,
+      "previousRiskScore": 48,
+      "trend": "stable",
+      "reasoning": "Last-mile delivery automation advancing but doorstep delivery complexities remain. Drone and robot delivery limited to specific scenarios.",
+      "aiCapabilities": "Route optimization, autonomous delivery, package handling",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Administrative Assistant",
+      "category": "Administrative",
+      "riskScore": 82,
+      "previousRiskScore": 81,
+      "trend": "stable",
+      "reasoning": "Enterprise deployment features make scheduling, email management, and coordination tasks more automatable. Human judgment still needed for complex situations.",
+      "aiCapabilities": "Scheduling, email management, document preparation, meeting coordination",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Data Entry Clerk",
+      "category": "Administrative",
+      "riskScore": 91,
+      "previousRiskScore": 90,
+      "trend": "stable",
+      "reasoning": "Highly automatable task with minimal remaining human advantage. Enterprise deployment readiness accelerates adoption.",
+      "aiCapabilities": "Data extraction, form filling, validation, transcription",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Receptionist",
+      "category": "Administrative",
+      "riskScore": 74,
+      "previousRiskScore": 73,
+      "trend": "stable",
+      "reasoning": "Conversational AI and scheduling automation continue to advance. Physical presence and human touch still valued in some contexts.",
+      "aiCapabilities": "Call handling, scheduling, visitor management, basic inquiries",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Customer Service Rep",
+      "category": "Administrative",
+      "riskScore": 84,
+      "previousRiskScore": 83,
+      "trend": "stable",
+      "reasoning": "Enterprise conversational AI deployment accelerating. Routine inquiries highly automatable, complex issues still benefit from human empathy.",
+      "aiCapabilities": "Chatbot responses, ticket routing, knowledge base, sentiment analysis",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Real Estate Agent",
+      "category": "Sales & Marketing",
+      "riskScore": 43,
+      "previousRiskScore": 42,
+      "trend": "stable",
+      "reasoning": "Property search and matching increasingly automated but negotiation, local knowledge, and relationship management remain human strengths.",
+      "aiCapabilities": "Property matching, market analysis, virtual tours, document generation",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Marketing Manager",
+      "category": "Sales & Marketing",
+      "riskScore": 47,
+      "previousRiskScore": 46,
+      "trend": "stable",
+      "reasoning": "Campaign creation and analysis tools improving but strategic positioning and creative direction remain human-led.",
+      "aiCapabilities": "Campaign analysis, content generation, A/B testing, customer segmentation",
+      "timeHorizon": "2-3 years"
+    },
+    {
+      "name": "Sales Rep (Inside)",
+      "category": "Sales & Marketing",
+      "riskScore": 61,
+      "previousRiskScore": 60,
+      "trend": "stable",
+      "reasoning": "Lead qualification and outreach increasingly automated with enterprise tools. Complex B2B sales still require relationship building.",
+      "aiCapabilities": "Lead scoring, email outreach, CRM management, call transcription",
+      "timeHorizon": "1-2 years"
+    },
+    {
+      "name": "SEO Specialist",
+      "category": "Sales & Marketing",
+      "riskScore": 71,
+      "previousRiskScore": 70,
+      "trend": "stable",
+      "reasoning": "Content optimization and technical SEO increasingly automated. Strategic positioning and algorithm adaptation require human expertise.",
+      "aiCapabilities": "Keyword research, content optimization, technical audits, competitor analysis",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Social Media Manager",
+      "category": "Sales & Marketing",
+      "riskScore": 66,
+      "previousRiskScore": 65,
+      "trend": "stable",
+      "reasoning": "Content generation and scheduling highly automatable. Brand voice and crisis management still require human judgment.",
+      "aiCapabilities": "Content creation, scheduling, engagement analysis, trend monitoring",
+      "timeHorizon": "Already happening"
+    },
+    {
+      "name": "Policy Analyst",
+      "category": "Government & Policy",
+      "riskScore": 42,
+      "previousRiskScore": 41,
+      "trend": "stable",
+      "reasoning": "Research and analysis tools improving but political context, stakeholder management, and ethical considerations remain human-centered.",
+      "aiCapabilities": "Research synthesis, impact analysis, report generation, data analysis",
+      "timeHorizon": "3-5 years"
+    },
+    {
+      "name": "Government Clerk",
+      "category": "Government & Policy",
+      "riskScore": 69,
+      "previousRiskScore": 68,
+      "trend": "stable",
+      "reasoning": "Form processing and records management increasingly automated but government adoption typically slower due to regulations and legacy systems.",
+      "aiCapabilities": "Document processing, records management, form validation, inquiry response",
+      "timeHorizon": "1-2 years"
+    }
+  ]
+}

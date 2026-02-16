@@ -1,0 +1,143 @@
+{
+  "date": "2026-02-18",
+  "generatedAt": "2026-02-18T15:45:45.333Z",
+  "overall": {
+    "score": 68,
+    "previousScore": 67,
+    "change": 1,
+    "threatLevel": "CRISPY",
+    "headline": "Chinese AI labs flood the zone with 10+ new models in 7 days; reasoning models and diffusion scaling dominate research"
+  },
+  "subIndices": [
+    {
+      "name": "Capability Cooked",
+      "slug": "capability",
+      "score": 78,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "The model release tempo has intensified dramatically with GLM-5, MiniMax-M2.5, and Qwen3-Coder-Next all launching within days of each other, showing 170K+ downloads and rapid GGUF quantization. ArXiv reveals significant theoretical advances in diffusion scaling, discrete diffusion efficiency gains (~12% FLOPs improvement), and RL reasoning dynamics. Physical commonsense reasoning for low-resource languages signals capability democratization.",
+      "keySignals": [
+        "GLM-5 hits 170K downloads in 1 week with MIT license and FP8 quantization",
+        "MiniMax-M2.5 and Qwen3-Coder-Next both launch with enterprise deployment tags",
+        "Research shows 12% FLOPs efficiency gain in masked diffusion with simple modifications",
+        "Multi-dimensional persistent sheaf Laplacians and quantum Gaussian processes expand model expressivity"
+      ],
+      "previousScore": 77
+    },
+    {
+      "name": "Jobs Cooked",
+      "slug": "jobs",
+      "score": 60,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "The proliferation of specialized models (coding, TTS, medical imaging, protein design) signals accelerating automation of knowledge work. Particularly concerning: RF-GPT teaching AI to handle wireless signals, QED-Nano for mathematical proofs, and MAC-AMP for drug design all target previously human-exclusive domains. The 30B-word Italian corpus and multi-agent drug scouting systems indicate AI is moving beyond English-centric, single-domain applications into comprehensive workflow replacement.",
+      "keySignals": [
+        "Qwen3-Coder-Next reaches 333K downloads, targeting software engineering displacement",
+        "CT-Bench and medical imaging models automate radiology tasks at scale",
+        "MAC-AMP multi-agent system autonomously scouts drug assets across non-English sources",
+        "RF-GPT bridges gap between signal processing and high-level reasoning for telecom"
+      ],
+      "previousScore": 59
+    },
+    {
+      "name": "Investment Cooked",
+      "slug": "investment",
+      "score": 74,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "The sheer volume of production-ready model releases with Azure deployment tags and enterprise-focused features (FP8 quantization, GGUF formats, vLLM support) demonstrates massive commercial momentum. Multiple Chinese labs are clearly in a deployment race, with models optimized for edge devices and on-device AI. The proliferation of 'Flash' and efficiency-focused variants indicates compute cost pressure is driving innovation rather than constraining it.",
+      "keySignals": [
+        "10+ models released with 'deploy:azure' tags indicating enterprise readiness",
+        "FP8 and GGUF quantization now standard, enabling edge deployment at scale",
+        "Multiple competing 'Flash' variants (GLM-4.7-Flash, JoyAI-LLM-Flash, Step-3.5-Flash)",
+        "OpenAI's GPT-OSS models accumulate 5M+ downloads, signaling open-source infrastructure lock-in"
+      ],
+      "previousScore": 73
+    },
+    {
+      "name": "Content Cooked",
+      "slug": "content",
+      "score": 66,
+      "change": 1,
+      "threatLevel": "CRISPY",
+      "reasoning": "ArXiv shows 60+ AI papers in a single day covering everything from LLM alignment to quantum computing, indicating research velocity remains extreme. HuggingFace trending shows rapid community uptake of new models with thousands of downloads within hours. The emergence of text-to-speech models (kani-tts-2-en, MioTTS) and specialized content generation tools (Turkish-Gemma, multi-language Aya) suggests content generation is becoming commoditized across modalities and languages.",
+      "keySignals": [
+        "60+ ArXiv papers published on Feb 16 alone spanning diverse AI domains",
+        "Multiple TTS models released including multilingual and emotion-capable variants",
+        "Testimole-conversational corpus: 30B words of Italian discussions for pretraining",
+        "CohereLabs releases tiny-aya covering 70+ languages for global content generation"
+      ],
+      "previousScore": 65
+    }
+  ],
+  "dailySummary": {
+    "date": "2026-02-18",
+    "narrative": "## Field Report — February 18, 2026\n\nThe **Chinese model labs have gone absolutely feral**. In the span of seven days, we've seen GLM-5, MiniMax-M2.5, Nanbeige4.1, MiniCPM-SALA, and Qwen3-Coder-Next all hit HuggingFace with production-ready releases. GLM-5 alone pulled 170K downloads and spawned three derivative versions (FP8, GGUF quantizations) before most people finished reading the model card. This isn't a research tempo anymore—this is an **industrial deployment race** with the safety rails removed.\n\nThe technical signals are particularly spicy today. ArXiv dropped research showing discrete diffusion models can be made **12% more FLOPs-efficient** with simple modifications to training—the kind of incremental-but-compounding improvement that quietly enables the next capability jump. Meanwhile, papers on \"Goldilocks RL\" and bounded-error neural PDE solvers suggest the community is cracking the code on making models both more capable and more reliable simultaneously. That's the worst-case scenario for gradual adaptation: **improvements that make AI both smarter and cheaper at the same time**.\n\nThe domain-specific model explosion continues unabated. We're seeing RF-GPT teaching AI to \"see\" wireless signals, CT-Bench for medical imaging with 20K+ annotated lesions, and MAC-AMP using multi-agent systems to scout drug assets across Chinese patent databases. These aren't research demos—they're **production systems targeting specific professional workflows**. The medical and pharma sectors should be particularly concerned: when AI can autonomously scan non-English patent filings and generate drug candidates, the entire business development function is in the crosshairs.\n\nOn the enterprise front, the proliferation of **Azure deployment tags and FP8 quantization** across major releases signals that cloud providers and model labs have aligned on commoditizing inference. OpenAI's GPT-OSS models sitting at 5M+ downloads represent infrastructure lock-in at scale. The message is clear: the big labs are moving from \"can we build it\" to \"can we deploy it everywhere, cheaply.\" Edge deployment via GGUF quantization means these models will run on laptops within months.\n\nThe research velocity remains absolutely unhinged—60+ papers on a single day covering everything from quantum Gaussian processes to protein design to Basque language models. The **community absorption rate** is the bottleneck now, not the innovation rate. We're past the point where any single human can track the frontier. That HuggingFace shows models getting thousands of downloads within hours of release suggests the deployment pipeline is becoming fully automated: release, quantize, deploy, repeat.",
+    "topSignals": [
+      "10+ major Chinese model releases in 7 days with enterprise deployment features",
+      "12% FLOPs efficiency gain demonstrated in discrete diffusion training",
+      "RF-GPT and CT-Bench show AI expanding into wireless signals and medical imaging",
+      "MAC-AMP multi-agent system autonomously scouts drug assets across languages",
+      "60+ ArXiv papers on Feb 16 alone with quantum computing, protein design, and reasoning advances"
+    ],
+    "outlook": "Watch for the first quarterly earnings calls mentioning AI-driven headcount reductions in professional services. The model release tempo suggests we'll see another wave of capability jumps within 2-3 weeks. Pay attention to enterprise adoption metrics—deployment tags and download velocity indicate we're past early adopter phase."
+  },
+  "dataSources": [
+    {
+      "name": "HuggingFace",
+      "slug": "huggingface",
+      "lastUpdated": "2026-02-18T15:44:41.432Z",
+      "status": "fresh",
+      "itemCount": 50
+    },
+    {
+      "name": "ArXiv",
+      "slug": "arxiv",
+      "lastUpdated": "2026-02-17T15:27:25.377Z",
+      "status": "fresh",
+      "itemCount": 100
+    },
+    {
+      "name": "News RSS",
+      "slug": "news-rss",
+      "lastUpdated": "2026-02-18T15:44:43.026Z",
+      "status": "fresh",
+      "itemCount": 36
+    },
+    {
+      "name": "Benchmarks",
+      "slug": "benchmarks",
+      "lastUpdated": "2026-02-18T15:44:41.302Z",
+      "status": "fresh",
+      "itemCount": 6
+    },
+    {
+      "name": "Metaculus",
+      "slug": "metaculus",
+      "lastUpdated": "2026-02-18T15:44:41.917Z",
+      "status": "fresh",
+      "itemCount": 3
+    },
+    {
+      "name": "Hacker News AI Density",
+      "slug": "hn-ai-density",
+      "lastUpdated": "2026-02-18T15:44:42.321Z",
+      "status": "fresh",
+      "itemCount": 10
+    },
+    {
+      "name": "Karpathy Tweets",
+      "slug": "karpathy-tweets",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 5
+    },
+    {
+      "name": "Inference Cost",
+      "slug": "inference-cost",
+      "lastUpdated": "2026-02-17T20:55:00Z",
+      "status": "fresh",
+      "itemCount": 9
+    }
+  ]
+}
